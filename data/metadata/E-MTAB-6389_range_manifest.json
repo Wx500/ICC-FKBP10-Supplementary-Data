@@ -1,0 +1,7 @@
+{
+  "url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/experiment/MTAB/E-MTAB-6389/E-MTAB-6389.processed.1.zip",
+  "bytes": 479897067,
+  "sha256": "41ac9fa943ecdaf4611f6e01aff5424611d31887eeb68858378bd46a041aa3f4",
+  "chunk_bytes": 4194304,
+  "n_chunks": 115
+}

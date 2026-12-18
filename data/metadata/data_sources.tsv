@@ -1,0 +1,9 @@
+﻿resource	role	analyzed_scope	official_url
+GSE107943	Paired bulk expression; supplementary OS	27 matched pairs; 30 tumors for OS	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107943
+GSE26566	Independent CCA expression context	104 CCA; 59 surrounding liver	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE26566
+GSE138709	Primary unselected single-cell atlas and CellChat	32871 cells; 8 libraries; 4 tumor donors	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138709
+GSE142784	Original-study fibroblast-enriched CAF states	2 enriched libraries; ICC24 overlaps GSE138709	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE142784
+GSE125449	Independent author-annotated single-cell localization	6033 cells; 10 verified iCCA donors	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125449
+E-MTAB-6389	OS primary access fallback	78 tumors; 75 with valid OS; 50 deaths	https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6389
+GPL17585	HTA2 exon platform mapping	Official self platform table; unambiguous gene mapping	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL17585
+Original CAF paper	Original author markers and nomenclature	J Hepatol 2020	https://doi.org/10.1016/j.jhep.2020.05.039

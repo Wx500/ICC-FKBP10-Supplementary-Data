@@ -1,0 +1,9 @@
+﻿feature	model	coefficient
+male	Ridge Cox	0.257610309487001
+vascular	Ridge Cox	0.287986621380466
+FKBP10_rank	Ridge Cox	4.13011760660372e-37
+Collagen_rank	Ridge Cox	2.82303653400035e-36
+male	Elastic-net Cox	0.257610309487001
+vascular	Elastic-net Cox	0.287986621380466
+FKBP10_rank	Elastic-net Cox	0
+Collagen_rank	Elastic-net Cox	0

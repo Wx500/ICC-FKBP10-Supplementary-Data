@@ -1,0 +1,18 @@
+{
+  "analysis_date": "2026-11-13",
+  "atlas_n": 32871,
+  "atlas_libraries": 8,
+  "atlas_tumor_donors": 4,
+  "validation_n": 6033,
+  "validation_donors": 10,
+  "CAF_n": 3289,
+  "CAF_donors": 6,
+  "CAF_state_counts": {
+    "Lipid-associated": 302,
+    "apCAF": 203,
+    "eCAF": 279,
+    "iCAF": 224,
+    "mCAF": 720,
+    "vCAF": 1561
+  }
+}

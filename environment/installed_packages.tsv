@@ -1,0 +1,825 @@
+Package	Version	Priority	Built	Repository	RemoteType	RemoteUsername	RemoteRepo	RemoteSubdir	RemoteRef	RemoteSha
+ALL	1.52.0		R 4.5.2; ; 2026-02-28 06:47:42 UTC; windows	Bioconductor 3.22						
+AUCell	1.32.0		R 4.5.2; ; 2026-02-28 08:27:43 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	a57f250c342d048ce388ef5c2c082ad6a354115a
+AnnotationDbi	1.72.0		R 4.5.2; ; 2025-11-09 10:59:55 UTC; windows	Bioconductor 3.22						
+AnnotationFilter	1.34.0		R 4.5.2; ; 2026-03-05 07:39:28 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	730457fdac505f620303c35b89ef58eafbfae6b7
+AnnotationHub	4.0.0		R 4.5.2; ; 2025-11-09 11:00:39 UTC; windows	Bioconductor 3.22						
+BBmisc	1.13.1		R 4.5.3; x86_64-w64-mingw32; 2026-08-10 00:50:25 UTC; windows	CRAN						
+BH	1.90.0-1		R 4.5.2; ; 2025-12-18 00:53:12 UTC; windows	CRAN						
+BPCells	0.3.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-14 10:28:13 UTC; windows		github	bnprks	BPCells	r	HEAD	814226d2c2b491e0137ae25b73a8ce42f5eedb44
+BSgenome	1.78.0		R 4.5.2; ; 2025-11-16 19:45:01 UTC; windows	Bioconductor 3.22						
+BSgenome.Mmusculus.UCSC.mm10	1.4.3		R 4.5.2; ; 2026-10-26 08:29:09 UTC; windows							
+Biobase	2.70.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:43:27 UTC; windows	Bioconductor 3.22						
+BiocBaseUtils	1.12.0		R 4.5.2; ; 2025-11-09 10:57:16 UTC; windows	Bioconductor 3.22						
+BiocFileCache	3.0.0		R 4.5.2; ; 2025-11-09 10:57:08 UTC; windows	Bioconductor 3.22						
+BiocGenerics	0.56.0		R 4.5.2; ; 2025-11-09 10:42:57 UTC; windows	Bioconductor 3.22						
+BiocIO	1.20.0		R 4.5.2; ; 2025-11-16 19:41:24 UTC; windows	Bioconductor 3.22						
+BiocManager	1.30.27		R 4.5.2; ; 2025-11-15 12:35:15 UTC; windows	CRAN						
+BiocNeighbors	2.4.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:44:35 UTC; windows	Bioconductor 3.22						
+BiocParallel	1.44.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:43:03 UTC; windows	Bioconductor 3.22						
+BiocSingular	1.26.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-17 08:09:01 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	d1108986ae7c998704c7c3dbe53bebf5b5b79d3d
+BiocVersion	3.22.0		R 4.5.0; ; 2025-06-05 12:32:54 UTC; windows	Bioconductor 3.22						
+Biostrings	2.78.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:56:32 UTC; windows	Bioconductor 3.22						
+Boruta	10.0.0		R 4.5.3; ; 2026-06-22 02:25:04 UTC; windows	CRAN						
+Cairo	1.7-0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:39:36 UTC; windows	CRAN						
+CellChat	1.6.1		R 4.5.2; x86_64-w64-mingw32; 2025-12-25 19:27:26 UTC; windows		github	sqjin	CellChat		HEAD	e4f68625b074247d619c2e488d33970cc531e17c
+CompQuadForm	1.4.4		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:16 UTC; windows	CRAN						
+ComplexHeatmap	2.26.1		R 4.5.2; ; 2026-03-02 04:30:17 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	880562b42a0cf2c190b461c045198463232a6305
+ConsensusClusterPlus	1.74.0		R 4.5.2; ; 2026-02-20 05:51:20 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	4015c97af1fd96a6cbe6bbd3766875717c122711
+DBI	1.3.0		R 4.5.3; ; 2026-06-22 02:01:30 UTC; windows	CRAN						
+DDRTree	0.1.6		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 03:46:21 UTC; windows	CRAN						
+DEP	1.32.0		R 4.5.2; ; 2026-08-14 05:46:13 UTC; windows	Bioconductor 3.22						
+DESeq2	1.50.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-12 04:04:43 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	d90821a3153a27b2a6b727df7188ea7a5b8929fd
+DEoptimR	1.2-1		R 4.5.3; ; 2026-09-15 22:47:19 UTC; windows	CRAN						
+DOSE	4.4.0		R 4.5.2; ; 2025-11-09 11:27:47 UTC; windows	Bioconductor 3.22						
+DT	0.34.0		R 4.5.2; ; 2025-11-08 04:13:38 UTC; windows	CRAN						
+DelayedArray	0.36.1		R 4.5.3; ; 2026-04-01 06:38:44 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	1f8a9cbf34a5e998eae016f3410bdfe2bee490e4
+DelayedMatrixStats	1.32.0		R 4.5.2; ; 2025-11-09 10:49:07 UTC; windows	Bioconductor 3.22						
+Deriv	4.2.0		R 4.5.2; ; 2025-11-08 01:58:59 UTC; windows	CRAN						
+DiagrammeR	1.0.12		R 4.5.3; ; 2026-07-01 05:42:56 UTC; windows	CRAN	standard				DiagrammeR	1.0.12
+DiagrammeRsvg	0.1		R 4.5.3; ; 2026-07-01 03:18:11 UTC; windows	CRAN	standard				DiagrammeRsvg	0.1
+DiceKriging	1.6.1		R 4.5.3; x86_64-w64-mingw32; 2026-08-10 00:51:37 UTC; windows	CRAN						
+DirichletMultinomial	1.52.0		R 4.5.2; x86_64-w64-mingw32; 2026-02-20 05:45:32 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	bfdb1c5f3fec7d26743345c5e0f72714d3ea5631
+DoubletFinder	2.0.6		R 4.5.2; ; 2025-11-10 11:26:12 UTC; windows		github	chris-mcginnis-ucsf	DoubletFinder		HEAD	1b244d8f0d54b4b1cb4365639931bbb16f01e1cd
+DropletUtils	1.30.0		R 4.5.2; x86_64-w64-mingw32; 2026-03-04 09:09:20 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	6ef5eaaeb94aa2cf45e116852a9c315139e2a869
+EnhancedVolcano	1.28.2		R 4.5.2; ; 2026-03-01 09:21:53 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	dae20c75382d8a65a781bc9ae5fbe6a756401e86
+EnvStats	3.1.0		R 4.5.3; ; 2026-06-15 02:42:35 UTC; windows	CRAN						
+ExperimentHub	3.0.0		R 4.5.2; ; 2025-11-09 11:02:46 UTC; windows	Bioconductor 3.22						
+FNN	1.1.4.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:33:01 UTC; windows	CRAN	standard				FNN	1.1.4.1
+FactoMineR	2.15		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 06:46:08 UTC; windows	CRAN						
+Formula	1.2-5		R 4.5.2; ; 2025-11-01 00:31:43 UTC; windows	CRAN						
+GEOquery	2.78.0		R 4.5.2; ; 2025-11-09 11:15:06 UTC; windows	Bioconductor 3.22						
+GGally	2.4.0		R 4.5.2; ; 2025-11-08 04:49:42 UTC; windows	CRAN						
+GO.db	3.22.0		R 4.5.2; ; 2025-11-09 11:26:52 UTC; windows							
+GOSemSim	2.36.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 11:27:23 UTC; windows	Bioconductor 3.22						
+GPArotation	2025.3-1		R 4.5.2; ; 2025-11-01 00:32:16 UTC; windows	CRAN						
+GSEABase	1.72.0		R 4.5.2; ; 2025-11-11 19:47:06 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	8f4e176962268e1a366d812f615c8ae6bc98b0f8
+GSVA	2.4.4		R 4.5.2; x86_64-w64-mingw32; 2025-12-15 04:36:35 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	e48e8226fb4a4a7319326732f62ec8d767aeda3b
+GenomeInfoDb	1.46.2		R 4.5.2; ; 2026-03-04 08:02:13 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	149c9caca06d2572b64b8b8119ddb622e72b8edb
+GenomicAlignments	1.46.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-16 19:43:23 UTC; windows	Bioconductor 3.22						
+GenomicFeatures	1.62.0		R 4.5.2; ; 2025-11-16 19:45:37 UTC; windows	Bioconductor 3.22						
+GenomicRanges	1.62.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:47:06 UTC; windows	Bioconductor 3.22						
+GeomxTools	3.14.0		R 4.5.2; ; 2026-03-08 08:55:42 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	5afc17d385236f0e09e468d08c3bdb29dbe57466
+GetoptLong	1.0.5		R 4.5.2; ; 2025-11-08 02:04:21 UTC; windows	CRAN						
+GlobalOptions	0.1.2		R 4.5.2; ; 2025-11-08 02:00:16 UTC; windows	CRAN						
+HDF5Array	1.38.0		R 4.5.2; ; 2025-11-09 11:02:16 UTC; windows	Bioconductor 3.22						
+HSMMSingleCell	1.30.0		R 4.5.2; ; 2025-12-15 15:38:25 UTC; windows	Bioconductor 3.22						
+HiddenMarkov	1.8-14		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:46:53 UTC; windows	CRAN						
+Hmisc	5.2-4		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 16:05:37 UTC; windows	CRAN						
+IOBR	0.99.99		R 4.5.2; ; 2025-11-23 17:43:18 UTC; windows		github	IOBR	IOBR		HEAD	4ce31d009f2937f99f72aabd323e40a67fcb57c1
+IRanges	2.44.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:45:22 UTC; windows	Bioconductor 3.22						
+JASPAR2024	0.99.7		R 4.5.2; ; 2026-10-26 08:28:32 UTC; windows	Bioconductor 3.21						
+KEGGREST	1.50.0		R 4.5.2; ; 2025-11-09 10:59:19 UTC; windows	Bioconductor 3.22						
+KMsurv	0.1-6		R 4.5.2; ; 2025-11-01 00:34:03 UTC; windows	CRAN						
+KernSmooth	2.23-26	recommended	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:58:36 UTC; windows	CRAN						
+LoomExperiment	1.28.0		R 4.5.2; ; 2025-11-12 07:56:35 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	4b227efbd4772245e231c34da4787bd7a6777b1e
+MALDIquant	1.22.3		R 4.5.3; x86_64-w64-mingw32; 2026-08-10 00:52:03 UTC; windows	CRAN						
+MASS	7.3-65	recommended	R 4.5.2; x86_64-w64-mingw32; 2025-11-08 01:58:58 UTC; windows	CRAN						
+MCMCpack	1.7-1		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 04:16:43 UTC; windows	CRAN						
+MCPcounter	1.2.0		R 4.5.2; ; 2026-02-28 05:45:36 UTC; windows		github	ebecht	MCPcounter	Source	master	b6eac73e91c246fcff0bb1a5c68a816cd588fc48
+MRMix	0.1.0		R 4.5.2; ; 2025-11-16 18:32:21 UTC; windows		github	gqi	MRMix		HEAD	56afdb2bc96760842405396f5d3f02e60e305039
+MRPRESSO	1.0		R 4.5.2; ; 2025-11-16 18:32:31 UTC; windows		github	rondolab	MR-PRESSO		HEAD	3e3c92d7eda6dce0d1d66077373ec0f7ff4f7e87
+MSnbase	2.36.0		R 4.5.2; x86_64-w64-mingw32; 2026-03-05 03:47:17 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	5d008719233a36b6655823208b04c484391c41c2
+Maaslin2	1.24.1		R 4.5.3; ; 2026-03-17 06:08:40 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	b4535fa4ed9000f1cd4e552f724a5e969d82b857
+Matrix	1.7-4	recommended	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:53:05 UTC; windows	CRAN						
+MatrixGenerics	1.22.0		R 4.5.2; ; 2025-11-09 10:42:52 UTC; windows	Bioconductor 3.22						
+MatrixModels	0.5-4		R 4.5.2; ; 2025-11-08 03:04:37 UTC; windows	CRAN						
+MetaboCoreUtils	1.18.1		R 4.5.2; ; 2026-03-05 06:51:07 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	4cd047f6088b1039c4f0827fed314bc34c873c61
+MicrobiomeStat	1.4		R 4.5.3; x86_64-w64-mingw32; 2026-09-16 01:43:17 UTC; windows	CRAN	standard				MicrobiomeStat	
+ModelMetrics	1.2.2.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 14:20:18 UTC; windows	CRAN						
+MsCoreUtils	1.22.1		R 4.5.2; x86_64-w64-mingw32; 2026-02-24 08:34:04 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	5370600f8c3d27ae88e202c6b75ed4250852769d
+MultiAssayExperiment	1.36.2		R 4.5.3; ; 2026-03-29 06:18:10 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	06078605a7b53193a6dbfc71865e30ddf10d87cb
+NADA	1.6-1.2		R 4.5.3; ; 2026-09-16 00:17:08 UTC; windows	CRAN	standard				NADA	
+NMF	0.28		R 4.5.2; x86_64-w64-mingw32; 2025-12-23 03:58:56 UTC; windows	CRAN						
+NanoStringNCTools	1.18.0		R 4.5.2; ; 2026-02-23 09:39:30 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	00af008d1bcdf24e321e1341a389f483a124d0da
+PRROC	1.4		R 4.5.3; ; 2026-04-29 01:27:59 UTC; windows	CRAN	standard				PRROC	1.4
+PSMatch	1.14.0		R 4.5.2; ; 2026-03-05 08:30:24 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	eedaf3a9270b0c4752572e5829718f9d4c6260d1
+ParamHelpers	1.14.2		R 4.5.3; x86_64-w64-mingw32; 2026-08-10 00:53:24 UTC; windows	CRAN						
+ProtGenerics	1.42.0		R 4.5.2; ; 2026-02-22 07:41:38 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	672cf15787b9e832d534ba543375f8ae574fb603
+Publish	2025.07.24		R 4.5.2; ; 2025-11-15 15:29:58 UTC; windows	CRAN						
+QFeatures	1.20.0		R 4.5.2; ; 2026-02-23 09:05:28 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	bde5b545f737a9e0b394fecabc0899e24fe67a14
+R.cache	0.17.0		R 4.5.2; ; 2025-11-15 14:20:18 UTC; windows	CRAN						
+R.methodsS3	1.8.2		R 4.5.2; ; 2025-11-01 00:31:23 UTC; windows	CRAN						
+R.oo	1.27.1		R 4.5.2; ; 2025-11-01 01:45:51 UTC; windows	CRAN						
+R.utils	2.13.0		R 4.5.3; ; 2026-10-21 01:21:16 UTC; windows	CRAN	standard				R.utils	
+R6	2.6.1		R 4.5.2; ; 2025-11-01 00:30:56 UTC; windows	CRAN						
+RANN	2.6.3		R 4.5.3; x86_64-w64-mingw32; 2026-10-21 01:22:37 UTC; windows	CRAN	standard				RANN	
+RBGL	1.86.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-11 16:53:33 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	a15bddece459497941508fd768366d76a09e52a4
+RColorBrewer	1.1-3		R 4.5.2; ; 2025-11-01 00:30:56 UTC; windows	CRAN						
+RCurl	1.98-1.17		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:35:34 UTC; windows	CRAN						
+RMySQL	0.11.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 13:32:38 UTC; windows	CRAN						
+ROCR	1.0-11		R 4.5.2; ; 2025-11-01 02:02:01 UTC; windows	CRAN						
+RProtoBufLib	2.22.0		R 4.5.2; x86_64-w64-mingw32; 2026-01-24 23:16:57 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	64168669f522588fe9a2ae55a2486919d8d1fd3b
+RSQLite	2.4.4		R 4.5.2; x86_64-w64-mingw32; 2025-11-12 10:20:29 UTC; windows	CRAN						
+RSpectra	0.16-2		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:02:08 UTC; windows	CRAN						
+RUnit	0.4.33.1		R 4.5.2; ; 2025-11-01 00:36:02 UTC; windows	CRAN						
+RadialMR	1.2.1		R 4.5.2; ; 2025-11-16 18:37:08 UTC; windows		github	WSpiller	RadialMR		HEAD	02bb57ec60be5b2841d5f7893feb1ad81f9f204a
+Rcpp	1.1.0		R 4.5.1; x86_64-w64-mingw32; 2025-10-29 01:42:43 UTC; windows	CRAN						
+RcppAnnoy	0.0.22		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:53 UTC; windows	CRAN						
+RcppArmadillo	15.2.2-1		R 4.5.2; x86_64-w64-mingw32; 2025-11-23 17:04:15 UTC; windows	CRAN						
+RcppEigen	0.3.4.0.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:26 UTC; windows	CRAN						
+RcppHNSW	0.6.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:53 UTC; windows	CRAN						
+RcppML	0.3.7		R 4.5.2; x86_64-w64-mingw32; 2025-12-23 03:19:07 UTC; windows	CRAN						
+RcppParallel	5.1.11-1		R 4.5.2; x86_64-w64-mingw32; 2025-12-23 02:17:07 UTC; windows	CRAN						
+RcppProgress	0.4.2		R 4.5.2; ; 2025-11-01 00:32:43 UTC; windows	CRAN						
+RcppTOML	0.2.3		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:54 UTC; windows	CRAN						
+RcppThread	2.4.0		R 4.5.3; x86_64-w64-mingw32; 2026-10-21 01:22:44 UTC; windows	CRAN	standard				RcppThread	
+Rdpack	2.6.4		R 4.5.2; ; 2025-11-08 01:58:59 UTC; windows	CRAN						
+ReactomePA	1.54.0		R 4.5.2; ; 2026-01-24 23:20:24 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	36f3c2fd28ea5b09036e2e74aa28393faf97abf9
+ResidualMatrix	1.20.0		R 4.5.2; ; 2025-11-14 10:41:03 UTC; windows	Bioconductor 3.22						
+Rhdf5lib	1.32.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:57:27 UTC; windows	Bioconductor 3.22						
+RhpcBLASctl	0.23-42		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:39:29 UTC; windows	CRAN						
+Rhtslib	3.6.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-16 19:41:31 UTC; windows	Bioconductor 3.22						
+Rigraphlib	1.2.0		R 4.5.2; x86_64-w64-mingw32; 2026-03-01 08:27:04 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	e14ac37a0227794f440f57f9d572b75944d108ae
+Rsamtools	2.26.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-16 19:42:31 UTC; windows	Bioconductor 3.22						
+Rtsne	0.17		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:57 UTC; windows	CRAN						
+S4Arrays	1.10.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:46:48 UTC; windows	Bioconductor 3.22						
+S4Vectors	0.48.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:44:05 UTC; windows	Bioconductor 3.22						
+S7	0.2.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:30:56 UTC; windows	CRAN						
+SCopeLoomR	0.13.0		R 4.5.2; ; 2026-02-13 06:46:02 UTC; windows		github	aertslab	SCopeLoomR		HEAD	20f4e0af5ecdbb748a088d52400e24b42ed30a24
+SQUAREM	2021.1		R 4.5.2; ; 2025-11-01 00:33:33 UTC; windows	CRAN						
+ScaledMatrix	1.18.0		R 4.5.2; ; 2025-11-14 10:40:46 UTC; windows	Bioconductor 3.22						
+Scissor	2.0.0		R 4.5.2; x86_64-w64-mingw32; 2026-04-24 01:06:31 UTC; windows		github	sunduanchen	Scissor		HEAD	311560a1f160f665917e7da0fcf289914ee99773
+Seqinfo	1.0.0		R 4.5.2; ; 2025-11-09 10:46:38 UTC; windows	Bioconductor 3.22						
+Seurat	5.6.0		R 4.5.3; x86_64-w64-mingw32; 2026-10-21 06:04:05 UTC; windows	CRAN	standard				Seurat	
+SeuratDisk	0.0.0.9021		R 4.5.2; ; 2026-02-11 07:25:16 UTC; windows		github	mojaveazure	seurat-disk		HEAD	877d4e18ab38c686f5db54f8cd290274ccdbe295
+SeuratObject	5.2.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:02:06 UTC; windows	CRAN						
+SeuratWrappers	0.4.0		R 4.5.2; ; 2025-11-14 10:50:04 UTC; windows		github	satijalab	seurat-wrappers		HEAD	a1eb0d8b039ad6d5ef0ff1332fd8eb1c0c223553
+SingleCellExperiment	1.32.0		R 4.5.2; ; 2025-11-10 06:29:39 UTC; windows	Bioconductor 3.22						
+SingleR	2.12.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:51:20 UTC; windows	Bioconductor 3.22						
+SparseArray	1.10.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:47:29 UTC; windows	Bioconductor 3.22						
+SparseM	1.84-2		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 01:59:00 UTC; windows	CRAN						
+SpatialExperiment	1.20.0		R 4.5.2; ; 2025-11-12 03:07:46 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	dfdda19601f21d466d90d4bc096f6d74ab5c5ca1
+Spectra	1.20.1		R 4.5.2; ; 2026-03-07 04:09:59 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	3663eb961c517362334c1771216086fb7f0ea8a2
+SpiecEasi	1.99.0		R 4.5.2; x86_64-w64-mingw32; 2026-09-18 18:17:58 UTC; windows		github	zdk123	SpiecEasi		HEAD	03b96da02445a451924d293c76a588a02afd3ba6
+SummarizedExperiment	1.40.0		R 4.5.2; ; 2025-11-09 10:48:40 UTC; windows	Bioconductor 3.22						
+TCGAbiolinks	2.38.0		R 4.5.2; ; 2026-03-05 07:59:20 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	29c7106e0b15abb7c21dd72c70849185fed81177
+TCGAbiolinksGUI.data	1.30.0		R 4.5.2; ; 2026-03-12 05:31:54 UTC; windows	Bioconductor 3.22						
+TFBSTools	1.48.0		R 4.5.2; x86_64-w64-mingw32; 2026-01-24 22:00:23 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	77e9a0ecead6c94afb2571a76e28848dfb407a11
+TFMPvalue	1.0.0		R 4.5.3; x86_64-w64-mingw32; 2026-10-23 16:55:41 UTC; windows	CRAN						
+TH.data	1.1-5		R 4.5.2; ; 2025-11-23 17:26:59 UTC; windows	CRAN						
+TMB	1.9.25		R 4.5.3; x86_64-w64-mingw32; 2026-09-16 00:14:57 UTC; windows	CRAN						
+TSMRhelper	0.0.9		R 4.5.2; ; 2025-11-17 16:14:20 UTC; windows		github	RightSZ	TSMRhelper		HEAD	93b08e372aa7b52df848c7745cde25391e51c9f2
+TTR	0.24.4		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 03:25:17 UTC; windows	CRAN						
+TrajectoryUtils	1.18.0		R 4.5.2; ; 2025-11-12 03:09:29 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	4cf65d40f2463df87e260fc444bd330055e3790f
+TwoSampleMR	0.6.24		R 4.5.2; ; 2025-11-16 18:37:24 UTC; windows		github	MRCIEU	TwoSampleMR		HEAD	0046ff384db2c5295b30ea912e151eeb4e83482c
+TxDb.Hsapiens.UCSC.hg19.knownGene	3.22.1		R 4.5.2; ; 2026-04-23 16:34:52 UTC; windows							
+UCSC.utils	1.6.1		R 4.5.2; ; 2026-03-05 07:39:34 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	625d5544d0de9cb47ea67364136efc1535c67682
+UCell	2.14.0		R 4.5.2; ; 2026-03-04 08:35:14 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	4d114560bbd24031448e1984b110267be513df36
+UniProt.ws	2.50.1		R 4.5.2; ; 2026-03-07 04:01:00 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	3132015ac641472444a820309d44cb2ba407dafd
+UpSetR	1.4.1		R 4.5.2; ; 2026-05-25 17:41:54 UTC; windows		github	hms-dbmi	UpSetR		HEAD	d2dd1d9e9ffc2b3bc47509467f89f37aefe7cb93
+V8	8.0.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:34:04 UTC; windows	CRAN						
+VGAM	1.1-14		R 4.5.2; x86_64-w64-mingw32; 2025-12-06 00:51:13 UTC; windows	CRAN						
+VariantAnnotation	1.56.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-16 19:46:11 UTC; windows	Bioconductor 3.22						
+VennDiagram	1.7.3		R 4.5.2; ; 2025-11-08 03:05:44 UTC; windows	CRAN						
+WGCNA	1.74		R 4.5.2; x86_64-w64-mingw32; 2026-02-25 04:45:45 UTC; windows	CRAN						
+Wrench	1.28.0		R 4.5.2; ; 2026-03-01 09:22:33 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	9dea78fbe4b8d19c388a560f7eeddf7bee9edd48
+WriteXLS	6.8.0		R 4.5.2; ; 2025-11-01 00:35:46 UTC; windows	CRAN						
+XML	3.99-0.20		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 11:14:24 UTC; windows	CRAN						
+XVector	0.50.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:46:20 UTC; windows	Bioconductor 3.22						
+abind	1.4-8		R 4.5.2; ; 2025-11-01 00:31:41 UTC; windows	CRAN						
+ade4	1.7-24		R 4.5.3; x86_64-w64-mingw32; 2026-09-16 00:13:10 UTC; windows	CRAN						
+admisc	0.40		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 02:03:58 UTC; windows	CRAN						
+affy	1.88.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-16 13:39:57 UTC; windows	Bioconductor 3.22						
+affyio	1.80.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-16 13:39:34 UTC; windows	Bioconductor 3.22						
+alabaster.base	1.10.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 11:00:56 UTC; windows	Bioconductor 3.22						
+alabaster.matrix	1.10.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 11:03:00 UTC; windows	Bioconductor 3.22						
+alabaster.ranges	1.10.0		R 4.5.2; ; 2025-11-09 11:02:36 UTC; windows	Bioconductor 3.22						
+alabaster.schemas	1.10.0		R 4.5.2; ; 2025-11-09 10:57:18 UTC; windows	Bioconductor 3.22						
+alabaster.se	1.10.0		R 4.5.2; ; 2025-11-09 11:03:29 UTC; windows	Bioconductor 3.22						
+anndata	0.8.0		R 4.5.2; ; 2026-01-23 02:59:53 UTC; windows	CRAN	standard				anndata	0.8.0
+annotate	1.88.0		R 4.5.2; ; 2025-11-11 13:22:35 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	bc0d5a07cf29902d84eb8b9594ff66103e484faf
+ape	5.8-1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:34:24 UTC; windows	CRAN						
+aplot	0.3.0		R 4.5.3; ; 2026-06-23 23:51:16 UTC; windows	CRAN						
+argparse	2.3.1		R 4.5.2; ; 2025-12-23 03:03:50 UTC; windows	CRAN						
+arm	1.15-3		R 4.5.3; ; 2026-06-22 04:17:02 UTC; windows	CRAN						
+arrow	24.0.0		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 03:49:38 UTC; windows	CRAN						
+askpass	1.2.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:45:50 UTC; windows	CRAN						
+assertthat	0.2.1		R 4.5.2; ; 2025-11-08 01:59:17 UTC; windows	CRAN						
+assorthead	1.4.0		R 4.5.2; ; 2025-11-09 10:43:23 UTC; windows	Bioconductor 3.22						
+babelgene	22.9		R 4.5.2; ; 2025-12-23 04:14:03 UTC; windows	CRAN						
+backports	1.5.1		R 4.5.3; x86_64-w64-mingw32; 2026-04-11 23:53:41 UTC; windows	CRAN						
+base	4.5.2	base	R 4.5.2; ; 2025-10-31 09:51:23 UTC; windows							
+base64enc	0.1-6		R 4.5.2; x86_64-w64-mingw32; 2026-02-06 00:51:45 UTC; windows	CRAN						
+basilisk	1.22.0		R 4.5.2; ; 2026-02-28 08:41:09 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	18be55f8facf3e96bb4c84fbf99eefb229275c87
+batchelor	1.26.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-14 10:42:53 UTC; windows	Bioconductor 3.22						
+bbotk	1.13.1		R 4.5.2; x86_64-w64-mingw32; 2026-09-18 17:08:04 UTC; windows	CRAN	standard				bbotk	
+bcellViper	1.46.0		R 4.5.2; ; 2026-04-19 12:32:40 UTC; windows	Bioconductor 3.22						
+beachmat	2.26.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:49:27 UTC; windows	Bioconductor 3.22						
+beeswarm	0.4.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:38:58 UTC; windows	CRAN						
+bigD	0.3.1		R 4.5.3; ; 2026-08-17 00:38:07 UTC; windows	CRAN	standard				bigD	0.3.1
+biglm	0.9-3		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 02:02:23 UTC; windows	CRAN						
+biocViews	1.78.2		R 4.5.3; ; 2026-04-03 04:36:24 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	9be849882243c385979224f82457ec923ffc233f
+biocmake	1.2.0		R 4.5.2; ; 2026-02-23 09:20:32 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	ee210d09a3d5d99606fcf6529a1b42527fd104e5
+biomaRt	2.66.2		R 4.5.3; ; 2026-03-14 04:18:47 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	d5e1d363cf857ca786d47bfcd171f6637f0a930a
+biomformat	1.38.3		R 4.5.3; ; 2026-03-16 06:26:51 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	0747f37ae47430c955097496942d10b42e4721b4
+bit	4.6.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:16 UTC; windows	CRAN						
+bit64	4.6.0-1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:45:55 UTC; windows	CRAN						
+bitops	1.0-9		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:16 UTC; windows	CRAN						
+blob	1.3.0		R 4.5.3; ; 2026-06-22 03:47:54 UTC; windows	CRAN						
+bluster	1.20.0		R 4.5.2; x86_64-w64-mingw32; 2025-12-25 19:23:34 UTC; windows	Bioconductor 3.22						
+boot	1.3-32	recommended	R 4.5.2; ; 2025-10-31 09:58:12 UTC; windows	CRAN						
+brew	1.0-10		R 4.5.2; ; 2025-11-01 00:31:55 UTC; windows	CRAN						
+brio	1.1.5		R 4.5.1; x86_64-w64-mingw32; 2025-10-29 01:43:44 UTC; windows	CRAN						
+broom	1.0.13		R 4.5.3; ; 2026-06-22 05:36:05 UTC; windows	CRAN						
+bslib	0.11.0		R 4.5.3; ; 2026-06-22 03:47:48 UTC; windows	CRAN						
+caTools	1.18.3		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:45:55 UTC; windows	CRAN						
+cachem	1.1.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:45:46 UTC; windows	CRAN						
+callr	3.8.0		R 4.5.3; ; 2026-06-22 03:20:30 UTC; windows	CRAN						
+car	3.1-5		R 4.5.3; ; 2026-04-22 04:15:40 UTC; windows	CRAN						
+carData	3.0-6		R 4.5.3; ; 2026-06-22 02:01:50 UTC; windows	CRAN						
+cards	0.9.0		R 4.5.3; ; 2026-08-21 23:53:23 UTC; windows	CRAN	standard				cards	0.9.0
+cardx	0.3.4		R 4.5.3; ; 2026-08-17 05:13:00 UTC; windows	CRAN	standard				cardx	0.3.4
+caret	7.0-1		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 16:28:43 UTC; windows	CRAN						
+celldex	1.20.0		R 4.5.2; ; 2025-11-09 11:03:53 UTC; windows	Bioconductor 3.22						
+cellranger	1.1.0		R 4.5.2; ; 2025-11-01 02:38:10 UTC; windows	CRAN						
+checkmate	2.3.4		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 02:01:43 UTC; windows	CRAN						
+chemometrics	1.4.4		R 4.5.3; ; 2026-09-16 00:04:36 UTC; windows	CRAN						
+cigarillo	1.0.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-16 19:41:11 UTC; windows	Bioconductor 3.22						
+circlize	0.4.18		R 4.5.3; ; 2026-06-22 03:06:38 UTC; windows	CRAN						
+class	7.3-23	recommended	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:58:52 UTC; windows	CRAN						
+classInt	0.4-11		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 03:25:11 UTC; windows	CRAN						
+cli	3.6.5		R 4.5.1; x86_64-w64-mingw32; 2025-10-29 01:42:42 UTC; windows	CRAN	standard				cli	3.6.5
+clipr	0.8.1		R 4.5.3; ; 2026-06-22 02:01:29 UTC; windows	CRAN						
+clock	0.7.4		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 03:48:05 UTC; windows	CRAN						
+clue	0.3-68		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 02:03:09 UTC; windows	CRAN						
+cluster	2.1.8.2	recommended	R 4.5.3; x86_64-w64-mingw32; 2026-06-22 02:01:36 UTC; windows	CRAN						
+clusterProfiler	4.18.1		R 4.5.2; ; 2025-11-09 11:28:30 UTC; windows	Bioconductor 3.22						
+cmapR	1.22.0		R 4.5.2; ; 2026-02-04 09:13:11 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	7a01f1eb9c412042822e9fa4dc5cc16c7266f8d4
+cmprsk	2.2-12		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 14:57:36 UTC; windows	CRAN						
+coda	0.19-4.1		R 4.5.2; ; 2025-12-23 02:17:34 UTC; windows	CRAN						
+codetools	0.2-20	recommended	R 4.5.2; ; 2025-10-31 09:58:26 UTC; windows	CRAN						
+coin	1.4-3		R 4.5.2; x86_64-w64-mingw32; 2025-12-23 03:56:33 UTC; windows	CRAN						
+collections	0.3.12		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 02:05:31 UTC; windows	CRAN						
+coloc	5.2.3		R 4.5.2; ; 2025-11-15 15:03:11 UTC; windows	CRAN						
+colorspace	2.1-2		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 01:59:25 UTC; windows	CRAN						
+combinat	0.0-8		R 4.5.2; ; 2025-11-01 00:34:22 UTC; windows	CRAN						
+commonmark	2.0.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:03 UTC; windows	CRAN						
+compiler	4.5.2	base	R 4.5.2; ; 2025-10-31 09:47:11 UTC; windows							
+conflicted	1.2.0		R 4.5.2; ; 2025-11-01 01:52:32 UTC; windows	CRAN						
+copykat	1.2.5		R 4.5.2; ; 2026-06-25 05:19:34 UTC; windows		github	navinlabcode	copykat		HEAD	01924c0999bb660064da8d3e1561615ac6efb76f
+corrplot	0.95		R 4.5.2; ; 2025-11-08 01:59:14 UTC; windows	CRAN						
+cowplot	1.2.0		R 4.5.2; ; 2025-11-01 02:19:33 UTC; windows	CRAN						
+cplm	0.7-12.1		R 4.5.3; x86_64-w64-mingw32; 2026-09-16 01:15:41 UTC; windows	CRAN						
+cpp11	0.5.5		R 4.5.3; ; 2026-06-22 02:01:27 UTC; windows	CRAN						
+crayon	1.5.3		R 4.5.2; ; 2025-11-01 00:31:04 UTC; windows	CRAN						
+credentials	2.0.3		R 4.5.2; ; 2025-11-01 02:01:54 UTC; windows	CRAN						
+crosstalk	1.2.2		R 4.5.2; ; 2025-11-01 01:52:29 UTC; windows	CRAN						
+curl	7.1.0		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 02:01:38 UTC; windows	CRAN						
+cytolib	2.22.0		R 4.5.2; x86_64-w64-mingw32; 2026-01-24 21:22:09 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	13c3c9c3e83637cf124aebb289e2a68cdb5916fc
+data.table	1.18.6.1		R 4.5.3; x86_64-w64-mingw32; 2026-10-21 01:20:49 UTC; windows	CRAN	standard				data.table	
+datasets	4.5.2	base	R 4.5.2; ; 2025-10-31 09:50:15 UTC; windows							
+dbplyr	2.6.0		R 4.5.3; ; 2026-06-18 13:18:39 UTC; windows	CRAN						
+dbscan	1.2.5		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 02:07:50 UTC; windows	CRAN						
+dcurves	0.5.1		R 4.5.2; ; 2026-02-25 04:34:24 UTC; windows	CRAN	standard				dcurves	0.5.1
+decoupleR	2.16.0		R 4.5.2; ; 2026-03-04 08:22:59 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	ff3aa1d8dac686c11b8611a840a2b5cf30df6902
+deldir	2.0-4		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:51 UTC; windows	CRAN						
+dendextend	1.19.1		R 4.5.2; ; 2025-11-08 03:42:36 UTC; windows	CRAN						
+desc	1.4.3		R 4.5.2; ; 2025-11-01 00:31:21 UTC; windows	CRAN						
+devtools	2.5.2		R 4.5.3; ; 2026-08-10 04:06:01 UTC; windows	CRAN	standard				devtools	2.5.2
+diagram	1.6.5		R 4.5.2; ; 2025-11-01 00:33:32 UTC; windows	CRAN						
+diffobj	0.3.6		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:21 UTC; windows	CRAN						
+digest	0.6.38		R 4.5.2; x86_64-w64-mingw32; 2025-11-12 10:20:25 UTC; windows	CRAN						
+dir.expiry	1.18.0		R 4.5.2; ; 2026-03-01 09:22:02 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	6d768b34100713a2e1f24c88d1a87fbea2cad758
+distributional	0.8.0		R 4.5.3; ; 2026-06-23 23:51:11 UTC; windows	CRAN						
+dlm	1.1-6.1		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 02:07:06 UTC; windows	CRAN						
+doBy	4.7.1		R 4.5.3; ; 2026-06-22 06:36:48 UTC; windows	CRAN						
+doParallel	1.0.17		R 4.5.2; ; 2025-11-08 03:04:39 UTC; windows	CRAN						
+dorothea	1.22.0		R 4.5.2; ; 2026-04-19 12:32:45 UTC; windows	Bioconductor 3.22						
+dotCall64	1.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:35 UTC; windows	CRAN						
+downlit	0.4.5		R 4.5.2; ; 2025-11-15 12:35:15 UTC; windows	CRAN						
+downloader	0.4.1		R 4.5.2; ; 2026-03-06 11:05:43 UTC; windows	CRAN						
+dplyr	1.2.1		R 4.5.3; x86_64-w64-mingw32; 2026-10-14 04:18:38 UTC; windows	CRAN	standard				dplyr	
+dqrng	0.4.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:45:59 UTC; windows	CRAN						
+dtplyr	1.3.3		R 4.5.3; ; 2026-06-22 05:07:05 UTC; windows	CRAN						
+dynamicTreeCut	1.63-1		R 4.5.2; ; 2025-11-01 00:37:18 UTC; windows	CRAN						
+e1071	1.7-17		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 03:20:25 UTC; windows	CRAN						
+edgeR	4.8.2		R 4.5.2; x86_64-w64-mingw32; 2026-02-22 05:07:02 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	af0343acbb3998d2d2bb3e3d259bbee17a2c8a7e
+ellipse	0.5.0		R 4.5.2; ; 2025-11-08 02:00:44 UTC; windows	CRAN						
+ellipsis	0.3.3		R 4.5.3; ; 2026-06-22 02:02:32 UTC; windows	CRAN						
+emmeans	2.0.3		R 4.5.3; ; 2026-06-22 02:03:52 UTC; windows	CRAN						
+emoa	0.5-3		R 4.5.3; x86_64-w64-mingw32; 2026-08-10 00:57:12 UTC; windows	CRAN						
+enrichR	3.4		R 4.5.3; ; 2026-06-22 04:06:16 UTC; windows	CRAN						
+enrichplot	1.30.5		R 4.5.2; ; 2026-03-02 05:58:32 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	fe2192bc5d42a76c0177f70d69f6b7bd6ae8e0db
+estimability	1.5.1		R 4.5.2; ; 2025-11-08 01:59:42 UTC; windows	CRAN						
+evaluate	1.0.5		R 4.5.2; ; 2025-11-01 00:31:20 UTC; windows	CRAN						
+exactRankTests	0.8-37		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 02:02:24 UTC; windows	CRAN						
+expm	1.0-0		R 4.5.2; x86_64-w64-mingw32; 2025-12-23 03:16:46 UTC; windows	CRAN						
+extraDistr	1.10.0.4		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 02:05:02 UTC; windows	CRAN						
+fBasics	4052.98		R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:50:56 UTC; windows	CRAN	standard				fBasics	
+factoextra	2.0.0		R 4.5.3; ; 2026-06-22 06:54:49 UTC; windows	CRAN						
+fansi	1.0.7		R 4.5.2; x86_64-w64-mingw32; 2025-11-23 17:04:01 UTC; windows	CRAN						
+farver	2.1.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:30:57 UTC; windows	CRAN						
+fastDummies	1.7.6		R 4.5.3; ; 2026-06-22 04:16:52 UTC; windows	CRAN						
+fastICA	1.2-7		R 4.5.2; x86_64-w64-mingw32; 2025-12-03 03:21:26 UTC; windows	CRAN						
+fastcluster	1.3.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:34:48 UTC; windows	CRAN						
+fastmap	1.2.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:30:57 UTC; windows	CRAN						
+fastmatch	1.1-6		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:35:08 UTC; windows	CRAN						
+fdrtool	1.2.18		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:39:52 UTC; windows	CRAN						
+fgsea	1.36.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 11:26:08 UTC; windows	Bioconductor 3.22						
+fields	17.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:52:26 UTC; windows	CRAN						
+filelock	1.0.3		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:40:05 UTC; windows	CRAN						
+findpython	1.0.9		R 4.5.2; ; 2025-12-23 02:26:42 UTC; windows	CRAN						
+fitdistrplus	1.2-4		R 4.5.2; ; 2025-11-01 02:19:43 UTC; windows	CRAN						
+flashClust	1.01-2		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:33:34 UTC; windows	CRAN						
+flexmix	2.3-20		R 4.5.3; ; 2026-08-05 10:32:22 UTC; windows	CRAN						
+flextable	0.9.10		R 4.5.2; ; 2025-11-08 04:13:30 UTC; windows	CRAN						
+flowCore	2.22.1		R 4.5.2; x86_64-w64-mingw32; 2026-01-30 20:51:41 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	0659ece7ba516fc152cf6b4c33c23836c23d0340
+fontBitstreamVera	0.1.1		R 4.5.2; ; 2025-11-01 00:34:03 UTC; windows	CRAN						
+fontLiberation	0.1.0		R 4.5.2; ; 2025-11-01 00:34:03 UTC; windows	CRAN						
+fontawesome	0.5.3		R 4.5.2; ; 2025-11-01 01:52:20 UTC; windows	CRAN						
+fontquiver	0.2.1		R 4.5.2; ; 2025-11-01 01:46:09 UTC; windows	CRAN						
+forcats	1.0.1		R 4.5.2; ; 2025-11-01 02:19:38 UTC; windows	CRAN						
+foreach	1.5.2		R 4.5.2; ; 2025-11-08 02:51:21 UTC; windows	CRAN						
+forecast	8.24.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 03:54:31 UTC; windows	CRAN						
+foreign	0.8-90	recommended	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:58:28 UTC; windows	CRAN						
+forestploter	1.1.3		R 4.5.2; ; 2025-11-08 03:08:50 UTC; windows	CRAN						
+formatR	1.14		R 4.5.2; ; 2025-11-01 00:34:15 UTC; windows	CRAN						
+formula.tools	1.7.1		R 4.5.2; ; 2025-11-08 02:51:48 UTC; windows	CRAN						
+fracdiff	1.5-3		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 02:00:01 UTC; windows	CRAN						
+fru	0.0.7		R 4.5.3; x86_64-w64-mingw32; 2026-05-08 23:51:47 UTC; windows	CRAN						
+fs	2.1.0		R 4.5.3; x86_64-w64-mingw32; 2026-08-10 00:47:53 UTC; windows	CRAN	standard				fs	2.1.0
+furrr	0.3.1		R 4.5.2; ; 2025-11-08 03:25:16 UTC; windows	CRAN						
+futile.logger	1.4.3		R 4.5.2; ; 2025-11-01 01:52:36 UTC; windows	CRAN						
+futile.options	1.0.1		R 4.5.2; ; 2025-11-01 00:34:16 UTC; windows	CRAN						
+future	1.80.0		R 4.5.3; ; 2026-10-21 02:33:01 UTC; windows	CRAN	standard				future	
+future.apply	1.20.0		R 4.5.2; ; 2025-11-01 01:52:22 UTC; windows	CRAN						
+gam	1.22-7		R 4.5.2; x86_64-w64-mingw32; 2026-01-23 02:34:38 UTC; windows	CRAN	standard				gam	1.22-7
+gargle	1.6.0		R 4.5.2; ; 2025-11-01 02:02:15 UTC; windows	CRAN						
+gdata	3.0.1		R 4.5.2; ; 2026-01-15 01:51:28 UTC; windows	CRAN						
+gdtools	0.4.4		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:02:44 UTC; windows	CRAN						
+genefilter	1.92.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-11 18:59:45 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	b24c1bad36d25d621936d3be766528bad0acd8b6
+generics	0.1.4		R 4.5.2; ; 2025-11-01 00:30:56 UTC; windows	CRAN						
+gert	2.2.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-16 19:25:25 UTC; windows	CRAN						
+ggVennDiagram	1.5.4		R 4.5.2; ; 2025-12-03 05:12:54 UTC; windows	CRAN						
+ggalluvial	0.12.5		R 4.5.2; ; 2025-12-25 04:00:03 UTC; windows	CRAN						
+ggbeeswarm	0.7.2		R 4.5.2; ; 2025-11-08 03:42:49 UTC; windows	CRAN						
+ggdist	3.3.3		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 03:42:33 UTC; windows	CRAN						
+ggforce	0.5.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:19:43 UTC; windows	CRAN						
+ggforestplot	0.1.0		R 4.5.2; ; 2025-11-20 22:25:46 UTC; windows		github	NightingaleHealth	ggforestplot		HEAD	547617e63fa481a5f28ffc56c07d46be4af688b2
+ggfun	0.2.0		R 4.5.2; ; 2025-11-01 02:40:35 UTC; windows	CRAN						
+ggiraph	0.9.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:40:41 UTC; windows	CRAN						
+ggnetwork	0.5.14		R 4.5.2; ; 2025-12-23 04:18:17 UTC; windows	CRAN						
+ggnewscale	0.5.2		R 4.5.2; ; 2025-11-01 02:02:37 UTC; windows	CRAN						
+ggplot2	4.0.3		R 4.5.3; ; 2026-10-21 03:20:31 UTC; windows	CRAN	standard				ggplot2	
+ggplotify	0.1.3		R 4.5.2; ; 2025-11-01 02:05:24 UTC; windows	CRAN						
+ggpubr	0.6.2		R 4.5.2; ; 2025-11-08 05:15:56 UTC; windows	CRAN						
+ggraph	2.2.2		R 4.5.2; x86_64-w64-mingw32; 2025-12-30 04:10:10 UTC; windows	CRAN						
+ggrastr	1.0.2		R 4.5.2; ; 2025-11-08 03:54:49 UTC; windows	CRAN						
+ggrepel	0.9.6		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:19:39 UTC; windows	CRAN						
+ggridges	0.5.7		R 4.5.2; ; 2025-11-01 02:19:43 UTC; windows	CRAN						
+ggsci	4.1.0		R 4.5.2; ; 2025-11-08 03:42:14 UTC; windows	CRAN						
+ggsignif	0.6.4		R 4.5.2; ; 2025-11-08 03:42:14 UTC; windows	CRAN						
+ggstance	0.3.7		R 4.5.2; ; 2025-11-08 03:28:16 UTC; windows	CRAN						
+ggstats	0.11.0		R 4.5.2; ; 2025-11-08 04:29:24 UTC; windows	CRAN						
+ggtangle	0.1.2		R 4.5.3; ; 2026-06-22 05:00:22 UTC; windows	CRAN	standard				ggtangle	0.1.2
+ggtext	0.1.2		R 4.5.2; ; 2025-11-15 15:14:22 UTC; windows	CRAN						
+ggthemes	5.2.0		R 4.5.3; ; 2026-06-15 03:09:01 UTC; windows	CRAN						
+ggtree	4.0.1		R 4.5.2; ; 2025-11-09 11:27:10 UTC; windows	Bioconductor 3.22						
+ggvenn	0.1.19		R 4.5.3; ; 2026-05-21 14:07:51 UTC; windows	CRAN	standard				ggvenn	0.1.19
+ggview	0.2.2		R 4.5.2; ; 2025-11-08 03:35:41 UTC; windows	CRAN						
+gh	1.5.0		R 4.5.2; ; 2025-11-01 02:19:37 UTC; windows	CRAN						
+gitcreds	0.1.2		R 4.5.2; ; 2025-11-01 00:31:51 UTC; windows	CRAN						
+glmGamPoi	1.22.0		R 4.5.2; x86_64-w64-mingw32; 2026-01-24 07:44:49 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	908cde9d595259b4a317343ddfbcf20036ef0895
+glmmTMB	1.1.14		R 4.5.3; x86_64-w64-mingw32; 2026-09-16 03:52:20 UTC; windows	CRAN						
+glmnet	4.1-10		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 03:25:23 UTC; windows	CRAN						
+globals	0.18.0		R 4.5.2; ; 2025-11-01 00:31:12 UTC; windows	CRAN						
+glue	1.8.1		R 4.5.3; x86_64-w64-mingw32; 2026-08-19 10:47:54 UTC; windows	CRAN	standard				glue	1.8.1
+gmm	1.9-1		R 4.5.3; x86_64-w64-mingw32; 2026-08-10 02:40:17 UTC; windows	CRAN						
+gmodels	2.19.1		R 4.5.2; ; 2026-01-15 01:55:07 UTC; windows	CRAN						
+goftest	1.2-3		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:51 UTC; windows	CRAN						
+googledrive	2.1.2		R 4.5.2; ; 2025-11-01 02:19:49 UTC; windows	CRAN						
+googlesheets4	1.1.2		R 4.5.2; ; 2025-11-01 02:38:30 UTC; windows	CRAN						
+gower	1.0.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:33:31 UTC; windows	CRAN						
+gplots	3.2.0		R 4.5.2; ; 2025-11-01 01:52:28 UTC; windows	CRAN						
+grDevices	4.5.2	base	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:48:22 UTC; windows							
+graph	1.88.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-11 19:24:48 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	424ddf67f5c7bfbe78f1a381ec4392271ac3fc24
+graphics	4.5.2	base	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:48:51 UTC; windows							
+graphite	1.56.0		R 4.5.2; ; 2026-03-07 03:45:01 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	d5cf4022574202115f5bf2948e9468ba13cf04ba
+graphlayouts	1.2.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 15:14:29 UTC; windows	CRAN						
+grid	4.5.2	base	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:50:44 UTC; windows							
+gridBase	0.4-7		R 4.5.2; ; 2025-12-23 02:22:46 UTC; windows	CRAN						
+gridExtra	2.3		R 4.5.2; ; 2025-12-30 02:47:01 UTC; windows	CRAN						
+gridGraphics	0.5-1		R 4.5.2; ; 2025-11-01 00:45:12 UTC; windows	CRAN						
+gridtext	0.1.5		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 14:56:36 UTC; windows	CRAN						
+grr	0.9.5		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:00:46 UTC; windows	CRAN						
+gson	0.1.0		R 4.5.2; ; 2025-11-01 03:12:13 UTC; windows	CRAN						
+gss	3.0-0		R 4.5.3; x86_64-w64-mingw32; 2026-08-21 23:53:50 UTC; windows	CRAN	standard				gss	
+gt	1.3.0		R 4.5.3; ; 2026-08-17 03:53:35 UTC; windows	CRAN	standard				gt	1.3.0
+gtable	0.3.6		R 4.5.2; ; 2025-11-01 01:52:20 UTC; windows	CRAN						
+gtools	3.9.5		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:16 UTC; windows	CRAN						
+gtsummary	2.5.1		R 4.5.3; ; 2026-08-17 05:28:20 UTC; windows	CRAN	standard				gtsummary	2.5.1
+gypsum	1.6.0		R 4.5.2; ; 2025-11-09 10:57:32 UTC; windows	Bioconductor 3.22						
+h5mread	1.2.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 11:00:15 UTC; windows	Bioconductor 3.22						
+hardhat	1.4.3		R 4.5.3; ; 2026-04-29 03:31:36 UTC; windows	CRAN	standard				hardhat	1.4.3
+harmony	1.2.4		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:43:21 UTC; windows	CRAN						
+hash	2.2.6.4		R 4.5.3; ; 2026-09-15 22:51:21 UTC; windows	CRAN						
+haven	2.5.5		R 4.5.3; x86_64-w64-mingw32; 2026-05-21 14:45:55 UTC; windows	CRAN	standard				haven	2.5.5
+hdf5r	1.3.12		R 4.5.2; x86_64-w64-mingw32; 2025-12-03 04:10:32 UTC; windows	CRAN						
+here	1.0.2		R 4.5.2; ; 2025-11-01 00:32:57 UTC; windows	CRAN						
+hexbin	1.28.5		R 4.5.2; x86_64-w64-mingw32; 2026-02-25 01:54:37 UTC; windows	CRAN	standard				hexbin	1.28.5
+hgu133a2.db	3.13.0		R 4.5.2; ; 2025-11-23 17:27:35 UTC; windows							
+hgu133plus2.db	3.13.0		R 4.5.2; ; 2025-12-25 14:00:42 UTC; windows							
+highr	0.11		R 4.5.2; ; 2025-11-01 01:45:49 UTC; windows	CRAN						
+hms	1.1.4		R 4.5.2; ; 2025-11-01 02:01:39 UTC; windows	CRAN						
+htmlTable	2.4.3		R 4.5.2; ; 2025-11-15 15:47:05 UTC; windows	CRAN						
+htmltools	0.5.8.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:45:50 UTC; windows	CRAN						
+htmlwidgets	1.6.4		R 4.5.2; ; 2025-11-01 02:38:13 UTC; windows	CRAN						
+httpuv	1.6.16		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:01:38 UTC; windows	CRAN						
+httr	1.4.7		R 4.5.2; ; 2025-11-01 02:01:44 UTC; windows	CRAN						
+httr2	1.2.1		R 4.5.2; ; 2025-11-01 02:01:54 UTC; windows	CRAN						
+huge	2.0.1		R 4.5.3; x86_64-w64-mingw32; 2026-09-16 01:22:12 UTC; windows	CRAN						
+hugene10sttranscriptcluster.db	8.8.0		R 4.5.2; ; 2025-11-16 13:56:07 UTC; windows							
+hugene10stv1cdf	2.18.0		R 4.5.2; ; 2025-11-16 13:42:03 UTC; windows							
+ica	1.0-3		R 4.5.2; ; 2025-11-01 00:32:49 UTC; windows	CRAN						
+ids	1.0.1		R 4.5.2; ; 2025-11-01 02:02:16 UTC; windows	CRAN						
+ieugwasr	1.1.0		R 4.5.2; ; 2025-11-08 04:08:32 UTC; windows	CRAN						
+igraph	2.3.3		R 4.5.3; x86_64-w64-mingw32; 2026-07-17 10:46:40 UTC; windows	CRAN	standard				igraph	2.3.3
+impute	1.84.0		R 4.5.2; x86_64-w64-mingw32; 2026-02-22 07:38:56 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	987333765032b156b0b3bb09a5defb85043d9520
+imputeLCMD	2.1		R 4.5.3; ; 2026-08-10 03:36:10 UTC; windows	CRAN						
+ini	0.3.1		R 4.5.2; ; 2025-11-01 00:31:51 UTC; windows	CRAN						
+ipred	0.9-15		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 15:29:25 UTC; windows	CRAN						
+irlba	2.3.5.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:02:06 UTC; windows	CRAN						
+isoband	0.2.7		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:30:57 UTC; windows	CRAN						
+iterators	1.0.14		R 4.5.2; ; 2025-11-08 01:59:03 UTC; windows	CRAN						
+janitor	2.2.1		R 4.5.3; ; 2026-05-21 14:46:19 UTC; windows	CRAN	standard				janitor	2.2.1
+jomo	2.7-6		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 03:42:31 UTC; windows	CRAN						
+jpeg	0.1-11		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:50 UTC; windows	CRAN						
+jquerylib	0.1.4		R 4.5.2; ; 2025-11-01 01:52:21 UTC; windows	CRAN						
+jskm	0.5.22		R 4.5.2; ; 2026-01-15 05:04:23 UTC; windows	CRAN						
+jsonlite	2.0.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:30:57 UTC; windows	CRAN						
+jsonvalidate	1.5.0		R 4.5.2; ; 2025-11-01 00:44:45 UTC; windows	CRAN						
+juicyjuice	0.1.0		R 4.5.3; ; 2026-08-17 01:36:45 UTC; windows	CRAN	standard				juicyjuice	0.1.0
+kernlab	0.9-33		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:03 UTC; windows	CRAN						
+km.ci	0.5-6		R 4.5.2; ; 2025-11-15 14:57:02 UTC; windows	CRAN						
+knitr	1.50		R 4.5.2; ; 2025-11-08 03:04:44 UTC; windows	CRAN						
+labeling	0.4.3		R 4.5.2; ; 2025-11-01 00:30:56 UTC; windows	CRAN						
+labelled	2.16.0		R 4.5.2; ; 2026-01-15 04:37:33 UTC; windows	CRAN						
+lambda.r	1.2.4		R 4.5.2; ; 2025-11-01 01:46:12 UTC; windows	CRAN						
+languageserver	0.3.16		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 15:38:40 UTC; windows	CRAN						
+lars	1.3		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:37:18 UTC; windows	CRAN						
+later	1.4.4		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:45:48 UTC; windows	CRAN						
+lattice	0.22-7	recommended	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:52:54 UTC; windows	CRAN						
+lava	1.8.2		R 4.5.2; ; 2025-11-15 14:56:48 UTC; windows	CRAN						
+lazyeval	0.2.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:42 UTC; windows	CRAN						
+leaps	3.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 02:00:49 UTC; windows	CRAN						
+leidenbase	0.1.35		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:19:52 UTC; windows	CRAN						
+lgr	0.5.2		R 4.5.3; ; 2026-09-15 22:47:52 UTC; windows	CRAN	standard				lgr	
+lhs	1.3.0		R 4.5.3; x86_64-w64-mingw32; 2026-08-10 00:55:03 UTC; windows	CRAN						
+libcoin	1.0-10		R 4.5.2; x86_64-w64-mingw32; 2025-12-23 02:18:21 UTC; windows	CRAN						
+lifecycle	1.0.5		R 4.5.3; ; 2026-07-17 09:51:15 UTC; windows	CRAN						
+limSolve	2.0.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 13:44:25 UTC; windows	CRAN						
+limma	3.66.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 11:14:47 UTC; windows	Bioconductor 3.22						
+lintr	3.2.0		R 4.5.2; ; 2025-11-08 03:07:12 UTC; windows	CRAN						
+listenv	0.10.0		R 4.5.2; ; 2025-11-08 00:51:38 UTC; windows	CRAN						
+litedown	0.8		R 4.5.2; ; 2025-11-15 13:30:46 UTC; windows	CRAN						
+lme4	1.1-37		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 03:25:13 UTC; windows	CRAN						
+lmerTest	3.2-1		R 4.5.3; ; 2026-06-15 03:08:27 UTC; windows	CRAN						
+lmtest	0.9-40		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:23 UTC; windows	CRAN						
+locfit	1.5-9.12		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 13:33:11 UTC; windows	CRAN						
+locuscomparer	1.0.0		R 4.5.2; ; 2025-11-25 19:11:21 UTC; windows		github	boxiangliu	locuscomparer		HEAD	47729dca80f929ea018b5662b12488f3d32cd401
+logging	0.10-111		R 4.5.3; ; 2026-09-15 22:54:59 UTC; windows	CRAN						
+logistf	1.26.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 05:11:11 UTC; windows	CRAN						
+lpSolve	5.6.23		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:33:20 UTC; windows	CRAN						
+lubridate	1.9.4		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:52:22 UTC; windows	CRAN						
+magick	2.9.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 13:34:11 UTC; windows	CRAN						
+magrittr	2.0.4		R 4.5.1; x86_64-w64-mingw32; 2025-10-29 01:42:45 UTC; windows	CRAN						
+maps	3.4.3		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:35 UTC; windows	CRAN						
+markdown	2.0		R 4.5.2; ; 2025-11-15 14:20:12 UTC; windows	CRAN						
+mathjaxr	1.8-0		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 01:59:03 UTC; windows	CRAN						
+matrixStats	1.5.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:24 UTC; windows	CRAN						
+maxstat	0.7-26		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 14:20:22 UTC; windows	CRAN						
+mclust	6.1.3		R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:48:41 UTC; windows	CRAN						
+mcmc	0.9-8		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 02:02:56 UTC; windows	CRAN						
+mediation	4.5.1		R 4.5.3; ; 2026-08-17 04:00:38 UTC; windows	CRAN	standard				mediation	4.5.1
+memoise	2.0.1		R 4.5.2; ; 2025-11-01 01:52:22 UTC; windows	CRAN						
+memuse	4.2-3		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:33:47 UTC; windows	CRAN						
+meta	8.2-1		R 4.5.2; ; 2025-11-08 04:29:12 UTC; windows	CRAN						
+metabook	0.2-0		R 4.5.3; ; 2026-06-22 02:03:57 UTC; windows	CRAN						
+metadat	1.4-0		R 4.5.2; ; 2025-11-08 02:51:22 UTC; windows	CRAN						
+metafor	4.8-0		R 4.5.2; ; 2025-11-08 03:04:41 UTC; windows	CRAN						
+metagenomeSeq	1.52.0		R 4.5.2; ; 2026-02-20 06:01:26 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	4135a424d59fbfec5cff8a41d8c3b592a5c81ec8
+metapod	1.18.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-11 15:35:08 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	6552a64cd51a5b6abf7cd199fbcea69e2a9c5b2d
+methods	4.5.2	base	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:50:21 UTC; windows							
+mets	1.3.8		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 15:14:47 UTC; windows	CRAN						
+mgcv	1.9-4	recommended	R 4.5.2; x86_64-w64-mingw32; 2025-11-08 00:51:41 UTC; windows	CRAN						
+miQC	1.18.0		R 4.5.2; ; 2026-02-23 08:38:54 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	3ec54291a784a9d26267eceac314ba81ffe86e79
+mice	3.18.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 05:07:34 UTC; windows	CRAN						
+microbenchmark	1.5.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 01:59:03 UTC; windows	CRAN						
+mime	0.13		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:30:57 UTC; windows	CRAN						
+miniUI	0.1.2		R 4.5.2; ; 2025-11-01 02:38:17 UTC; windows	CRAN						
+minqa	1.2.8		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 02:51:21 UTC; windows	CRAN						
+mirai	2.7.2		R 4.5.3; ; 2026-09-15 23:43:15 UTC; windows	CRAN	standard				mirai	
+mitml	0.4-5		R 4.5.2; ; 2025-11-08 04:49:37 UTC; windows	CRAN						
+mitools	2.4		R 4.5.2; ; 2026-01-15 01:50:03 UTC; windows	CRAN						
+mixsqp	0.3-54		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 14:41:17 UTC; windows	CRAN						
+mixtools	2.0.0.1		R 4.5.3; x86_64-w64-mingw32; 2026-04-19 03:59:30 UTC; windows	CRAN						
+mlbench	2.1-11		R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:47:52 UTC; windows	CRAN	standard				mlbench	
+mlr	2.19.3		R 4.5.3; x86_64-w64-mingw32; 2026-08-10 02:42:48 UTC; windows	CRAN						
+mlr3	1.8.0		R 4.5.3; ; 2026-09-16 00:39:16 UTC; windows	CRAN	standard				mlr3	
+mlr3mbo	1.2.1		R 4.5.3; x86_64-w64-mingw32; 2026-09-16 01:39:34 UTC; windows	CRAN	standard				mlr3mbo	
+mlr3measures	1.3.0		R 4.5.3; ; 2026-09-16 00:13:24 UTC; windows	CRAN	standard				mlr3measures	
+mlr3misc	0.23.0		R 4.5.3; x86_64-w64-mingw32; 2026-09-15 23:43:15 UTC; windows	CRAN	standard				mlr3misc	
+mlr3tuning	1.7.0		R 4.5.3; ; 2026-09-16 01:10:01 UTC; windows	CRAN	standard				mlr3tuning	
+mlrMBO	1.1.6		R 4.5.3; x86_64-w64-mingw32; 2026-08-10 03:16:49 UTC; windows	CRAN						
+mnormt	2.1.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:16 UTC; windows	CRAN						
+modeest	2.4.0		R 4.5.3; ; 2026-09-15 23:44:45 UTC; windows	CRAN	standard				modeest	
+modelr	0.1.11		R 4.5.2; ; 2025-11-01 03:44:33 UTC; windows	CRAN						
+modeltools	0.2-24		R 4.5.2; ; 2025-11-01 00:34:12 UTC; windows	CRAN						
+mogene10sttranscriptcluster.db	8.8.0		R 4.5.2; ; 2026-08-18 15:32:40 UTC; windows							
+monocle	2.38.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-14 07:33:28 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	9f2ab5bc963f53b7e40628930645435bcb129667
+monocle3	1.4.26		R 4.5.2; x86_64-w64-mingw32; 2025-11-14 10:43:36 UTC; windows		github	cole-trapnell-lab	monocle3		HEAD	4f4239a0afb0dd1941a0359ba6bec95eb0ccf628
+moocore	0.3.2		R 4.5.3; x86_64-w64-mingw32; 2026-09-15 23:43:24 UTC; windows	CRAN	standard				moocore	
+motifmatchr	1.32.0		R 4.5.2; x86_64-w64-mingw32; 2026-03-06 09:23:07 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	ef46b4892b87f729bf7cfed052786970ba2be973
+msigdbr	26.1.0		R 4.5.3; ; 2026-08-10 04:09:20 UTC; windows	CRAN	standard				msigdbr	26.1.0
+multcomp	1.4-29		R 4.5.2; ; 2025-11-15 15:14:21 UTC; windows	CRAN						
+multcompView	0.1-10		R 4.5.2; ; 2025-11-08 01:59:31 UTC; windows	CRAN						
+multtest	2.66.0		R 4.5.2; x86_64-w64-mingw32; 2026-02-19 08:09:23 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	2722ca27696f8a39a493a460b5c535cb65a6dd78
+mvtnorm	1.3-3		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 01:58:58 UTC; windows	CRAN						
+mzID	1.48.0		R 4.5.3; ; 2026-03-16 07:46:29 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	96e948549879059fdd995012cb639b64f5287bd4
+mzR	2.44.0		R 4.5.2; x86_64-w64-mingw32; 2026-03-12 09:29:31 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	26371343dfcc37531804a3376d921a981a77ec95
+nanonext	1.10.2		R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:47:53 UTC; windows	CRAN	standard				nanonext	
+ncdf4	1.24		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:38:38 UTC; windows	CRAN						
+network	1.19.0		R 4.5.2; x86_64-w64-mingw32; 2025-12-23 03:56:38 UTC; windows	CRAN						
+nhanesA	1.4.1		R 4.5.2; ; 2026-01-15 03:47:16 UTC; windows	CRAN						
+nichenetr	2.2.1.1		R 4.5.2; ; 2026-08-13 11:44:39 UTC; windows		github	saeyslab	nichenetr		HEAD	66f90d5eeafef280b2b2f339b3fd70ffec1781dd
+nlme	3.1-168	recommended	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:57:10 UTC; windows	CRAN						
+nloptr	2.2.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 01:59:03 UTC; windows	CRAN						
+nnet	7.3-20	recommended	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:58:55 UTC; windows	CRAN						
+norm	1.0-11.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:43:43 UTC; windows	CRAN						
+nortest	1.0-4		R 4.5.2; ; 2025-11-01 00:31:51 UTC; windows	CRAN						
+numDeriv	2016.8-1.1		R 4.5.2; ; 2025-11-01 00:31:10 UTC; windows	CRAN						
+officer	0.7.1		R 4.5.2; ; 2025-11-15 12:35:19 UTC; windows	CRAN						
+oncoPredict	1.2		R 4.5.2; ; 2026-04-23 16:35:24 UTC; windows		github	HuangLabUMN	oncoPredict		HEAD	247c54144d1432a5a66a0983c29fae35a7845378
+openssl	2.3.4		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:52:30 UTC; windows	CRAN						
+openxlsx	4.2.8.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 02:00:17 UTC; windows	CRAN						
+operator.tools	1.6.3		R 4.5.2; ; 2025-11-08 02:00:34 UTC; windows	CRAN						
+optparse	1.8.2		R 4.5.3; ; 2026-09-15 23:02:10 UTC; windows	CRAN						
+ordinal	2023.12-4.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 03:05:14 UTC; windows	CRAN						
+org.Hs.eg.db	3.22.0		R 4.5.2; ; 2025-11-09 11:39:27 UTC; windows							
+org.Mm.eg.db	3.22.0		R 4.5.2; ; 2026-01-08 07:40:05 UTC; windows							
+org.Rn.eg.db	3.22.0		R 4.5.2; ; 2026-08-14 05:48:52 UTC; windows							
+otel	0.2.0		R 4.5.2; ; 2025-11-01 00:30:57 UTC; windows	CRAN						
+pROC	1.19.0.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 02:51:22 UTC; windows	CRAN						
+pacman	0.5.1		R 4.5.3; ; 2026-08-17 00:40:51 UTC; windows	CRAN	standard				pacman	0.5.1
+pak	0.10.0		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 02:02:21 UTC; windows	CRAN						
+palmerpenguins	0.1.1		R 4.5.3; ; 2026-09-15 22:47:52 UTC; windows	CRAN	standard				palmerpenguins	
+pan	1.9		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 02:00:16 UTC; windows	CRAN						
+pander	0.6.6		R 4.5.2; x86_64-w64-mingw32; 2026-05-26 11:55:35 UTC; windows	CRAN	standard				pander	0.6.6
+paradox	1.0.1		R 4.5.3; ; 2026-09-16 00:13:24 UTC; windows	CRAN	standard				paradox	
+parallel	4.5.2	base	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:51:13 UTC; windows							
+parallelDist	0.2.7		R 4.5.2; x86_64-w64-mingw32; 2025-12-23 03:16:41 UTC; windows	CRAN						
+parallelMap	1.5.1		R 4.5.3; ; 2026-08-10 01:44:47 UTC; windows	CRAN						
+parallelly	1.45.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:15 UTC; windows	CRAN						
+patchwork	1.3.2		R 4.5.3; ; 2026-10-21 03:56:12 UTC; windows	CRAN	standard				patchwork	
+pbapply	1.7-4		R 4.5.2; ; 2025-11-01 00:32:16 UTC; windows	CRAN						
+pbkrtest	0.5.5		R 4.5.2; ; 2025-11-08 05:10:54 UTC; windows	CRAN						
+pbmcapply	1.5.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:33:10 UTC; windows	CRAN						
+pcaMethods	2.2.0		R 4.5.2; x86_64-w64-mingw32; 2026-03-08 08:45:55 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	0956371559bff825740ecfa5761ee3dc15eb4b5d
+pcaPP	2.0-5		R 4.5.3; x86_64-w64-mingw32; 2026-09-15 23:43:01 UTC; windows	CRAN						
+pdftools	3.9.0		R 4.5.3; x86_64-w64-mingw32; 2026-05-23 17:38:30 UTC; windows	CRAN	standard				pdftools	3.9.0
+pec	2025.06.24		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 16:42:37 UTC; windows	CRAN						
+permute	0.9-10		R 4.5.3; ; 2026-04-29 01:26:40 UTC; windows	CRAN	standard				permute	0.9-10
+pheatmap	1.0.13		R 4.5.2; ; 2025-11-01 02:01:49 UTC; windows	CRAN						
+phyclust	0.1-34		R 4.5.2; x86_64-w64-mingw32; 2025-12-23 03:24:21 UTC; windows	CRAN						
+phyloseq	1.54.2		R 4.5.2; ; 2026-02-28 04:01:34 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	2d15ed35baf6f4be5a02e7ec7040a9d8377a0086
+pillar	1.11.1		R 4.5.3; ; 2026-07-17 10:46:01 UTC; windows	CRAN						
+pixmap	0.4-14		R 4.5.2; ; 2025-11-01 00:34:22 UTC; windows	CRAN						
+pkgbuild	1.4.8		R 4.5.2; ; 2025-11-01 02:01:45 UTC; windows	CRAN						
+pkgconfig	2.0.3		R 4.5.2; ; 2025-11-01 00:30:56 UTC; windows	CRAN						
+pkgdown	2.2.0		R 4.5.2; ; 2025-11-08 00:52:42 UTC; windows	CRAN						
+pkgload	1.5.3		R 4.5.3; ; 2026-08-10 02:40:39 UTC; windows	CRAN	standard				pkgload	1.5.3
+plogr	0.2.0		R 4.5.2; ; 2025-11-01 00:33:43 UTC; windows	CRAN						
+plotly	4.11.0		R 4.5.2; ; 2025-11-01 03:25:17 UTC; windows	CRAN						
+plotrix	3.8-13		R 4.5.2; ; 2025-11-15 12:35:23 UTC; windows	CRAN						
+pls	2.9-0		R 4.5.3; ; 2026-04-22 00:54:53 UTC; windows	CRAN						
+plyr	1.8.9		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:03 UTC; windows	CRAN						
+png	0.1-8		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:50 UTC; windows	CRAN	standard				png	0.1-8
+polspline	1.1.25		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:35:13 UTC; windows	CRAN						
+polyclip	1.10-7		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:57 UTC; windows	CRAN						
+polynom	1.4-1		R 4.5.2; ; 2025-11-08 01:59:11 UTC; windows	CRAN						
+ppcor	1.1		R 4.5.2; ; 2025-11-15 13:34:33 UTC; windows	CRAN						
+pracma	2.4.6		R 4.5.2; ; 2025-11-15 13:31:20 UTC; windows	CRAN						
+praise	1.0.0		R 4.5.2; ; 2025-11-01 00:31:20 UTC; windows	CRAN						
+preprocessCore	1.72.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-16 13:39:44 UTC; windows	Bioconductor 3.22						
+presto	1.0.0		R 4.5.2; x86_64-w64-mingw32; 2026-01-06 12:18:17 UTC; windows		github	immunogenomics	presto		HEAD	7636b3d0465c468c35853f82f1717d3a64b3c8f6
+prettyunits	1.2.0		R 4.5.2; ; 2025-11-01 00:31:07 UTC; windows	CRAN						
+princurve	2.1.6		R 4.5.2; x86_64-w64-mingw32; 2025-12-03 03:22:55 UTC; windows	CRAN						
+processx	3.8.6		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:45:50 UTC; windows	CRAN						
+prodlim	2025.04.28		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 15:14:24 UTC; windows	CRAN						
+profvis	0.4.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:57:49 UTC; windows	CRAN						
+progress	1.2.3		R 4.5.2; ; 2025-11-01 02:19:29 UTC; windows	CRAN						
+progressr	0.18.0		R 4.5.2; ; 2025-11-08 00:51:39 UTC; windows	CRAN						
+promises	1.5.0		R 4.5.2; ; 2025-11-08 00:51:39 UTC; windows	CRAN						
+proxy	0.4-27		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 01:59:01 UTC; windows	CRAN						
+ps	1.9.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:32 UTC; windows	CRAN						
+pscl	1.5.9		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 02:00:17 UTC; windows	CRAN						
+psych	2.5.6		R 4.5.2; ; 2025-11-08 03:04:43 UTC; windows	CRAN						
+pulsar	0.3.13		R 4.5.2; ; 2026-09-18 18:16:24 UTC; windows	CRAN						
+purrr	1.2.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 00:51:41 UTC; windows	CRAN						
+pwalign	1.6.0		R 4.5.2; x86_64-w64-mingw32; 2026-02-20 05:52:38 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	fe44e6deaacf999b0c18f9e06ebe1d6a2eaef447
+qpdf	1.4.1		R 4.5.3; x86_64-w64-mingw32; 2026-05-23 17:10:42 UTC; windows	CRAN	standard				qpdf	1.4.1
+quadprog	1.5-8		R 4.5.0; x86_64-w64-mingw32; 2025-04-08 00:42:38 UTC; windows	CRAN						
+quantmod	0.4.28		R 4.5.2; ; 2025-11-08 03:42:12 UTC; windows	CRAN						
+quantreg	6.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 03:25:18 UTC; windows	CRAN						
+qvalue	2.42.0		R 4.5.2; ; 2025-11-09 11:27:04 UTC; windows	Bioconductor 3.22						
+ragg	1.5.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:19:37 UTC; windows	CRAN						
+randomForest	4.7-1.2		R 4.5.2; x86_64-w64-mingw32; 2026-02-18 01:44:22 UTC; windows	CRAN	standard				randomForest	4.7-1.2
+ranger	0.17.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 14:32:22 UTC; windows	CRAN						
+rappdirs	0.3.3		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:03 UTC; windows	CRAN						
+rbibutils	2.4		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 00:51:41 UTC; windows	CRAN						
+rcmdcheck	1.4.0		R 4.5.2; ; 2025-11-01 02:01:56 UTC; windows	CRAN						
+reactR	0.6.1		R 4.5.3; ; 2026-08-17 01:36:33 UTC; windows	CRAN	standard				reactR	0.6.1
+reactable	0.4.5		R 4.5.3; ; 2026-08-17 03:28:16 UTC; windows	CRAN	standard				reactable	0.4.5
+reactome.db	1.95.0		R 4.5.2; ; 2026-06-25 11:16:04 UTC; windows		local					
+readr	2.1.5		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:38:19 UTC; windows	CRAN						
+readxl	1.4.5		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 03:54:19 UTC; windows	CRAN						
+recipes	1.3.1		R 4.5.2; ; 2025-11-15 16:05:43 UTC; windows	CRAN						
+reformulas	0.4.4		R 4.5.3; ; 2026-09-16 00:13:18 UTC; windows	CRAN						
+registry	0.5-1		R 4.5.2; ; 2025-11-01 00:37:05 UTC; windows	CRAN						
+rematch	2.0.0		R 4.5.2; ; 2025-11-01 00:31:03 UTC; windows	CRAN						
+rematch2	2.1.2		R 4.5.2; ; 2025-11-01 02:19:50 UTC; windows	CRAN						
+remotes	2.5.0		R 4.5.3; ; 2026-10-21 01:23:29 UTC; windows	CRAN	standard				remotes	
+rentrez	1.2.4		R 4.5.2; ; 2025-11-01 02:04:37 UTC; windows	CRAN						
+renv	1.2.2		R 4.5.3; ; 2026-04-18 23:51:03 UTC; windows	CRAN						
+reprex	2.1.1		R 4.5.2; ; 2025-11-01 02:19:51 UTC; windows	CRAN						
+reshape	0.8.10		R 4.5.2; ; 2026-05-26 11:55:57 UTC; windows	CRAN	standard				reshape	0.8.10
+reshape2	1.4.5		R 4.5.2; x86_64-w64-mingw32; 2025-11-12 10:20:22 UTC; windows	CRAN						
+restfulr	0.0.16		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:36:10 UTC; windows	CRAN						
+reticulate	1.44.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 12:35:16 UTC; windows	CRAN						
+rex	1.2.1		R 4.5.2; ; 2025-11-15 13:39:29 UTC; windows	CRAN						
+rhdf5	2.54.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:59:36 UTC; windows	Bioconductor 3.22						
+rhdf5filters	1.22.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:57:54 UTC; windows	Bioconductor 3.22						
+ridge	3.3		R 4.5.3; x86_64-w64-mingw32; 2026-04-19 01:34:36 UTC; windows	CRAN						
+riskRegression	2025.09.17		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 16:38:48 UTC; windows	CRAN						
+rjags	4-17		R 4.5.2; x86_64-w64-mingw32; 2025-12-23 02:18:48 UTC; windows	CRAN						
+rjson	0.2.23		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:34:48 UTC; windows	CRAN						
+rjsoncons	1.3.3		R 4.5.3; x86_64-w64-mingw32; 2026-09-25 15:22:55 UTC; windows	CRAN						
+rlang	1.2.0		R 4.5.3; x86_64-w64-mingw32; 2026-05-21 11:25:06 UTC; windows	CRAN	standard				rlang	1.2.0
+rlist	0.4.6.2		R 4.5.2; ; 2026-01-23 01:50:02 UTC; windows	CRAN						
+rmarkdown	2.30		R 4.5.2; ; 2025-11-01 02:19:35 UTC; windows	CRAN						
+rmda	1.6		R 4.5.2; ; 2026-05-26 11:56:05 UTC; windows	CRAN						
+rms	8.1-0		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 16:28:55 UTC; windows	CRAN						
+rmutil	1.1.10		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:37:37 UTC; windows	CRAN	standard				rmutil	
+rngtools	1.5.2		R 4.5.2; ; 2025-12-23 03:02:03 UTC; windows	CRAN						
+robustbase	0.99-7		R 4.5.3; x86_64-w64-mingw32; 2026-09-15 23:43:04 UTC; windows	CRAN						
+roxygen2	7.3.3		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:38:19 UTC; windows	CRAN						
+rpart	4.1.24	recommended	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:58:41 UTC; windows	CRAN						
+rprojroot	2.1.1		R 4.5.2; ; 2025-11-01 00:31:20 UTC; windows	CRAN						
+rsample	1.3.1		R 4.5.2; ; 2025-11-08 04:29:34 UTC; windows	CRAN						
+rstatix	0.7.3		R 4.5.2; ; 2025-11-08 05:13:12 UTC; windows	CRAN						
+rstudioapi	0.17.1		R 4.5.2; ; 2025-11-01 00:31:28 UTC; windows	CRAN						
+rsvd	1.0.5		R 4.5.2; ; 2025-11-08 03:11:07 UTC; windows	CRAN						
+rsvg	2.7.0		R 4.5.3; x86_64-w64-mingw32; 2026-07-01 01:59:58 UTC; windows	CRAN	standard				rsvg	2.7.0
+rtracklayer	1.70.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-16 19:43:56 UTC; windows	Bioconductor 3.22						
+rversions	3.0.0		R 4.5.2; ; 2025-11-01 00:31:57 UTC; windows	CRAN						
+rvest	1.0.5		R 4.5.2; ; 2025-11-01 02:19:50 UTC; windows	CRAN						
+s2	1.1.9		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 02:51:34 UTC; windows	CRAN						
+sandwich	3.1-1		R 4.5.2; ; 2025-11-15 14:31:56 UTC; windows	CRAN						
+sass	0.4.10		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:52:22 UTC; windows	CRAN						
+scDblFinder	1.24.10		R 4.5.2; ; 2026-02-19 06:09:53 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	9d37a5cafc27aa820e8f9e28972306ef77a277b7
+scTenifoldKnk	1.0.2		R 4.5.2; ; 2026-01-07 18:30:56 UTC; windows		github	cailab-tamu	scTenifoldKnk		HEAD	23dbec04c69b3104f9db68b659d2696ef239aad4
+scTenifoldNet	1.3		R 4.5.2; ; 2026-01-07 18:18:15 UTC; windows		github	cailab-tamu	scTenifoldNet		HEAD	e8c63354548f0cd3579888049c73de36cf516b91
+scales	1.4.0		R 4.5.2; ; 2025-12-30 02:28:11 UTC; windows	CRAN						
+scater	1.38.0		R 4.5.2; ; 2025-11-11 17:30:16 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	64e2b5e064c5b27994a75016284e2e5cfaf36b49
+scattermore	1.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:19:46 UTC; windows	CRAN						
+scatterpie	0.2.6		R 4.5.2; ; 2025-11-01 03:02:13 UTC; windows	CRAN						
+scatterplot3d	0.3-44		R 4.5.2; ; 2025-11-01 00:33:33 UTC; windows	CRAN						
+sceasy	0.0.7		R 4.5.2; ; 2026-01-20 13:13:52 UTC; windows		github	cellgeni	sceasy		HEAD	c1c0bf973b0b3b67e013c01bf583d1fcc4c9f8cc
+scran	1.38.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-11 17:40:46 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	50cb1ba553f2714c87a13056a78dae9ecc35adaa
+scrapper	1.4.0		R 4.5.2; x86_64-w64-mingw32; 2026-03-04 09:17:53 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	4de467abd99d35558daef6241b676d279027d242
+sctransform	0.4.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:38:28 UTC; windows	CRAN						
+scuttle	1.20.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-14 10:41:19 UTC; windows	Bioconductor 3.22						
+segmented	2.2-1		R 4.5.3; ; 2026-04-19 02:01:41 UTC; windows	CRAN						
+selectr	0.5-0		R 4.5.2; ; 2025-11-23 17:04:44 UTC; windows	CRAN						
+seqLogo	1.76.0		R 4.5.2; ; 2026-02-27 07:02:20 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	5d40dcb99dd40d6630862a2e018840475f6edbe8
+sessioninfo	1.2.3		R 4.5.2; ; 2025-11-01 00:31:52 UTC; windows	CRAN						
+sf	1.0-22		R 4.5.2; x86_64-w64-mingw32; 2025-11-12 10:20:28 UTC; windows	CRAN						
+shadowtext	0.1.6		R 4.5.3; ; 2026-08-10 04:09:26 UTC; windows	CRAN						
+shape	1.4.6.1		R 4.5.2; ; 2025-11-01 00:31:21 UTC; windows	CRAN						
+shiny	1.11.1		R 4.5.2; ; 2025-11-01 02:19:31 UTC; windows	CRAN						
+shinydashboard	0.7.3		R 4.5.3; ; 2026-08-10 03:39:00 UTC; windows	CRAN						
+showtext	0.9-7		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 14:37:06 UTC; windows	CRAN						
+showtextdb	3.0		R 4.5.2; ; 2025-11-15 14:21:08 UTC; windows	CRAN						
+sitmo	2.0.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:33:02 UTC; windows	CRAN						
+slam	0.1-55		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:23 UTC; windows	CRAN						
+slider	0.3.3		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 12:35:36 UTC; windows	CRAN						
+slingshot	2.18.0		R 4.5.2; ; 2025-11-11 17:56:33 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	1c825f7a5eb8f9f9f4d1925fa920c5c67ea440b8
+smoof	1.7.0		R 4.5.3; x86_64-w64-mingw32; 2026-08-10 02:45:51 UTC; windows	CRAN						
+sna	2.8		R 4.5.2; x86_64-w64-mingw32; 2025-12-23 04:12:38 UTC; windows	CRAN						
+snakecase	0.11.1		R 4.5.2; ; 2025-11-08 03:25:28 UTC; windows	CRAN						
+snow	0.4-4		R 4.5.2; ; 2025-11-01 00:33:36 UTC; windows	CRAN						
+som	0.3-5.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:44:53 UTC; windows	CRAN						
+sourcetools	0.1.7-1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:03 UTC; windows	CRAN						
+sp	2.2-0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:51 UTC; windows	CRAN						
+spData	2.3.4		R 4.5.2; ; 2025-11-08 03:04:33 UTC; windows	CRAN						
+spacefillr	0.4.0		R 4.5.3; x86_64-w64-mingw32; 2026-09-15 23:43:27 UTC; windows	CRAN	standard				spacefillr	
+spacexr	1.2.0		R 4.5.2; ; 2026-02-23 09:01:49 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	b6d81f6261fe8cca5ded4e546213f58b6f7ca4f1
+spam	2.11-1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:45:51 UTC; windows	CRAN						
+sparseMatrixStats	1.22.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:43:39 UTC; windows	Bioconductor 3.22						
+sparsevctrs	0.3.4		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 14:56:46 UTC; windows	CRAN						
+spatial	7.3-18	recommended	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:58:58 UTC; windows	CRAN						
+spatstat	3.5-1		R 4.5.2; ; 2026-02-06 00:51:59 UTC; windows	CRAN	standard				spatstat	3.5-1
+spatstat.data	3.1-9		R 4.5.2; ; 2026-01-23 02:47:51 UTC; windows	CRAN	standard				spatstat.data	3.1-9
+spatstat.explore	3.7-0		R 4.5.2; x86_64-w64-mingw32; 2026-01-23 00:52:00 UTC; windows	CRAN	standard				spatstat.explore	3.7-0
+spatstat.geom	3.7-0		R 4.5.2; x86_64-w64-mingw32; 2026-01-23 03:07:00 UTC; windows	CRAN	standard				spatstat.geom	3.7-0
+spatstat.linnet	3.4-1		R 4.5.2; x86_64-w64-mingw32; 2026-02-01 00:54:32 UTC; windows	CRAN	standard				spatstat.linnet	3.4-1
+spatstat.model	3.6-1		R 4.5.2; x86_64-w64-mingw32; 2026-02-01 00:53:22 UTC; windows	CRAN	standard				spatstat.model	3.6-1
+spatstat.random	3.4-4		R 4.5.2; x86_64-w64-mingw32; 2026-01-23 00:51:07 UTC; windows	CRAN	standard				spatstat.random	3.4-4
+spatstat.sparse	3.1-0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:02:10 UTC; windows	CRAN						
+spatstat.univar	3.1-6		R 4.5.2; x86_64-w64-mingw32; 2026-01-23 02:34:32 UTC; windows	CRAN	standard				spatstat.univar	3.1-6
+spatstat.utils	3.2-1		R 4.5.2; x86_64-w64-mingw32; 2026-01-23 01:48:31 UTC; windows	CRAN	standard				spatstat.utils	3.2-1
+spdep	1.4-1		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 03:54:13 UTC; windows	CRAN						
+speedglm	0.3-5		R 4.5.2; ; 2025-11-08 03:12:20 UTC; windows	CRAN						
+splines	4.5.2	base	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:51:00 UTC; windows							
+stable	1.1.7		R 4.5.2; x86_64-w64-mingw32; 2026-02-18 00:51:41 UTC; windows	CRAN	standard				stable	
+stabledist	0.7-2		R 4.5.3; ; 2026-09-15 22:49:06 UTC; windows	CRAN	standard				stabledist	
+statip	0.2.3		R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:52:42 UTC; windows	CRAN	standard				statip	
+statmod	1.5.2		R 4.5.3; x86_64-w64-mingw32; 2026-10-21 01:21:32 UTC; windows	CRAN	standard				statmod	
+statnet.common	4.13.0		R 4.5.2; x86_64-w64-mingw32; 2025-12-23 03:16:35 UTC; windows	CRAN						
+stats	4.5.2	base	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:49:08 UTC; windows							
+stats4	4.5.2	base	R 4.5.2; ; 2025-10-31 09:51:04 UTC; windows							
+stringi	1.8.7		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:12 UTC; windows	CRAN						
+stringr	1.6.0		R 4.5.2; ; 2025-11-08 00:51:37 UTC; windows	CRAN						
+styler	1.11.0		R 4.5.2; ; 2025-11-15 14:58:14 UTC; windows	CRAN						
+survMisc	0.5.6		R 4.5.2; ; 2025-11-15 15:14:26 UTC; windows	CRAN						
+survey	4.5		R 4.5.3; x86_64-w64-mingw32; 2026-05-21 13:07:38 UTC; windows	CRAN	standard				survey	4.5
+survival	3.8-3	recommended	R 4.5.2; x86_64-w64-mingw32; 2026-01-15 02:51:01 UTC; windows	CRAN						
+survminer	0.5.1		R 4.5.2; ; 2025-11-15 16:48:25 UTC; windows	CRAN						
+susieR	0.14.2		R 4.5.2; ; 2025-11-15 14:43:05 UTC; windows	CRAN						
+sva	3.58.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-11 17:54:32 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	32d0f193bf9ce0bc467e75f329310ea45a9c3396
+svglite	2.2.2		R 4.5.2; x86_64-w64-mingw32; 2025-12-23 03:56:26 UTC; windows	CRAN						
+sys	3.4.3		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:20 UTC; windows	CRAN						
+sysfonts	0.8.9		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 13:38:38 UTC; windows	CRAN						
+systemfonts	1.3.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:52:26 UTC; windows	CRAN						
+tableone	0.13.2		R 4.5.2; ; 2026-01-15 04:42:23 UTC; windows	CRAN						
+tcltk	4.5.2	base	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:51:06 UTC; windows							
+tensor	1.5.1		R 4.5.2; ; 2025-11-01 00:33:00 UTC; windows	CRAN						
+testthat	3.3.2		R 4.5.3; x86_64-w64-mingw32; 2026-08-10 03:10:54 UTC; windows	CRAN	standard				testthat	3.3.2
+textshaping	1.0.4		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:01:56 UTC; windows	CRAN						
+tibble	3.3.0		R 4.5.1; x86_64-w64-mingw32; 2025-10-29 03:25:30 UTC; windows	CRAN						
+tidyHeatmap	1.13.1		R 4.5.2; ; 2025-11-15 16:00:58 UTC; windows	CRAN						
+tidydr	0.0.6		R 4.5.3; ; 2026-06-22 05:05:35 UTC; windows	CRAN						
+tidygraph	1.3.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 16:05:54 UTC; windows	CRAN						
+tidyr	1.3.2		R 4.5.3; x86_64-w64-mingw32; 2026-10-21 04:50:39 UTC; windows	CRAN	standard				tidyr	
+tidyselect	1.2.1		R 4.5.3; ; 2026-07-17 10:46:01 UTC; windows	CRAN						
+tidytree	0.4.6		R 4.5.2; ; 2025-11-01 03:00:08 UTC; windows	CRAN						
+tidyverse	2.0.0		R 4.5.2; ; 2025-11-08 04:50:07 UTC; windows	CRAN						
+timeDate	4051.111		R 4.5.2; ; 2025-11-01 00:31:23 UTC; windows	CRAN						
+timeROC	0.4		R 4.5.2; ; 2025-11-15 16:45:39 UTC; windows	CRAN						
+timeSeries	4052.112		R 4.5.3; ; 2026-09-15 22:47:23 UTC; windows	CRAN	standard				timeSeries	
+timechange	0.3.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 01:45:48 UTC; windows	CRAN						
+timereg	2.0.7		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 14:57:36 UTC; windows	CRAN						
+tinytex	0.59		R 4.5.3; ; 2026-05-23 17:10:04 UTC; windows	CRAN	standard				tinytex	0.59
+tmvtnorm	1.7		R 4.5.3; x86_64-w64-mingw32; 2026-08-10 03:10:35 UTC; windows	CRAN						
+tools	4.5.2	base	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:47:09 UTC; windows							
+tradeSeq	1.24.0		R 4.5.2; ; 2026-02-23 09:04:39 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	7eea99e915958402e5e9f71b3015d43fe52e20e8
+translations	4.5.2		R 4.5.2; ; 2025-10-31 09:51:18 UTC; windows							
+transport	0.15-4		R 4.5.3; x86_64-w64-mingw32; 2026-06-22 03:22:34 UTC; windows	CRAN						
+treeio	1.34.0		R 4.5.2; ; 2025-11-09 11:26:00 UTC; windows	Bioconductor 3.22						
+trend	1.1.6		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 02:06:25 UTC; windows	CRAN						
+truncnorm	1.0-9		R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:47:20 UTC; windows	CRAN	standard				truncnorm	
+tseries	0.10-58		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 03:54:12 UTC; windows	CRAN						
+tweedie	3.1.0		R 4.5.3; x86_64-w64-mingw32; 2026-09-15 23:45:07 UTC; windows	CRAN						
+tweenr	2.0.3		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:02:04 UTC; windows	CRAN						
+tzdb	0.5.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:16 UTC; windows	CRAN						
+ucminf	1.2.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:39 UTC; windows	CRAN						
+units	1.0-0		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 02:51:22 UTC; windows	CRAN						
+urca	1.3-4		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 03:05:15 UTC; windows	CRAN						
+urlchecker	1.0.1		R 4.5.2; ; 2025-11-01 00:31:59 UTC; windows	CRAN						
+usethis	3.2.1		R 4.5.2; ; 2025-11-01 02:38:19 UTC; windows	CRAN						
+utf8	1.2.6		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:30:56 UTC; windows	CRAN						
+utils	4.5.2	base	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:47:48 UTC; windows							
+uuid	1.2-1		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:32:39 UTC; windows	CRAN						
+uwot	0.2.4		R 4.5.2; x86_64-w64-mingw32; 2025-11-12 10:20:43 UTC; windows	CRAN						
+vctrs	0.7.3		R 4.5.3; x86_64-w64-mingw32; 2026-05-21 12:39:10 UTC; windows	CRAN	standard				vctrs	0.7.3
+vegan	2.7-3		R 4.5.3; x86_64-w64-mingw32; 2026-04-29 03:05:21 UTC; windows	CRAN	standard				vegan	2.7-3
+venn	1.12		R 4.5.2; ; 2025-12-03 03:29:46 UTC; windows	CRAN						
+vip	0.4.6		R 4.5.3; ; 2026-04-29 04:46:18 UTC; windows	CRAN	standard				vip	0.4.6
+viper	1.44.0		R 4.5.2; ; 2026-03-05 07:49:31 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	c5fb2c9e90c1607a4adf16cca117e1018114e15f
+vipor	0.4.7		R 4.5.2; ; 2025-11-08 02:00:41 UTC; windows	CRAN						
+viridis	0.6.5		R 4.5.2; ; 2025-12-30 03:03:38 UTC; windows	CRAN						
+viridisLite	0.4.2		R 4.5.2; ; 2025-11-01 00:30:57 UTC; windows	CRAN						
+visNetwork	2.1.4		R 4.5.3; ; 2026-07-01 04:38:27 UTC; windows	CRAN	standard				visNetwork	2.1.4
+vroom	1.6.6		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:19:38 UTC; windows	CRAN						
+vsn	3.78.1		R 4.5.3; x86_64-w64-mingw32; 2026-03-15 05:01:28 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	3f3cc16a304aa9930dbca71777f7cb91add9fcc4
+waldo	0.6.2		R 4.5.2; ; 2025-11-01 01:45:49 UTC; windows	CRAN						
+warp	0.2.2		R 4.5.2; x86_64-w64-mingw32; 2025-11-15 12:35:23 UTC; windows	CRAN						
+whisker	0.4.1		R 4.5.2; ; 2025-11-01 00:31:52 UTC; windows	CRAN						
+withr	3.0.2		R 4.5.2; ; 2025-11-01 00:30:56 UTC; windows	CRAN						
+wk	0.9.4		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 01:59:00 UTC; windows	CRAN						
+writexl	1.5.4		R 4.5.3; x86_64-w64-mingw32; 2026-04-29 01:25:23 UTC; windows	CRAN	standard				writexl	1.5.4
+xfun	0.54		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:27 UTC; windows	CRAN						
+xgboost	3.2.1.1		R 4.5.3; x86_64-w64-mingw32; 2026-04-29 02:41:10 UTC; windows	CRAN	standard				xgboost	3.2.1.1
+xml2	1.4.1		R 4.5.1; x86_64-w64-mingw32; 2025-10-29 00:51:05 UTC; windows	CRAN						
+xmlparsedata	1.0.5		R 4.5.2; ; 2025-11-15 13:39:29 UTC; windows	CRAN						
+xopen	1.0.1		R 4.5.2; ; 2025-11-01 01:52:26 UTC; windows	CRAN						
+xtable	1.8-4		R 4.5.2; ; 2025-11-01 00:30:58 UTC; windows	CRAN						
+xts	0.14.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 03:04:33 UTC; windows	CRAN						
+yaml	2.3.10		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:27 UTC; windows	CRAN						
+yardstick	1.4.0		R 4.5.3; x86_64-w64-mingw32; 2026-04-29 04:21:37 UTC; windows	CRAN	standard				yardstick	1.4.0
+yulab.utils	0.2.4		R 4.5.3; ; 2026-06-22 02:05:50 UTC; windows	CRAN	standard				yulab.utils	0.2.4
+zCompositions	1.6.2		R 4.5.3; ; 2026-09-16 00:41:33 UTC; windows	CRAN	standard				zCompositions	
+zellkonverter	1.20.1		R 4.5.2; ; 2026-03-28 12:14:52 UTC; windows	Bioconductor 3.22						
+zip	2.3.3		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:52 UTC; windows	CRAN						
+zoo	1.8-14		R 4.5.1; x86_64-w64-mingw32; 2025-10-29 02:31:08 UTC; windows	CRAN						

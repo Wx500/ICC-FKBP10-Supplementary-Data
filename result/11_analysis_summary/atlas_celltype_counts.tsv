@@ -1,0 +1,21 @@
+﻿condition	celltype	n_cells	n_libraries	n_donors
+Adjacent	T cells	8937	3	3
+Adjacent	Endothelial	852	3	3
+Adjacent	Dendritic	832	3	3
+Adjacent	Tumor epithelial	687	3	3
+Adjacent	Macrophages	2405	3	3
+Adjacent	B cells	968	3	3
+Adjacent	NK cells	724	3	3
+Adjacent	Cholangiocytes	667	3	3
+Adjacent	Hepatocytes	594	3	3
+Adjacent	Fibroblasts	120	3	3
+Tumor	Tumor epithelial	12444	5	4
+Tumor	Macrophages	1451	5	4
+Tumor	T cells	728	5	4
+Tumor	Dendritic	286	5	4
+Tumor	Fibroblasts	420	5	4
+Tumor	Endothelial	397	5	4
+Tumor	Cholangiocytes	41	5	4
+Tumor	B cells	231	5	4
+Tumor	NK cells	54	4	3
+Tumor	Hepatocytes	33	4	3

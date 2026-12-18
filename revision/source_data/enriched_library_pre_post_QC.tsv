@@ -1,0 +1,3 @@
+sample_id	n_before	n_after	median_genes_before	median_mt_before	median_genes_after	median_mt_after	max_mt_after
+ICC24S	4885	4854	2008	2.74680993955675	2012.5	2.73264934738956	19.7208737864078
+ICC32S	5661	2368	1958	22.8486646884273	2894	12.9386974306855	19.994476663905

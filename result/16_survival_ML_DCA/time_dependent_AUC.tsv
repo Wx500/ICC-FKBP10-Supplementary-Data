@@ -1,0 +1,19 @@
+﻿cohort	model	month	AUC	n_cases	n_controls
+Nested CV	Clinical Cox	12	0.522142927941322	14	57
+Nested CV	Clinical Cox	36	0.469766284639609	33	32
+Nested CV	Clinical Cox	60	0.592701598501308	42	19
+Nested CV	Ridge Cox	12	0.522142927941322	14	57
+Nested CV	Ridge Cox	36	0.469766284639609	33	32
+Nested CV	Ridge Cox	60	0.592701598501308	42	19
+Nested CV	Elastic-net Cox	12	0.522142927941322	14	57
+Nested CV	Elastic-net Cox	36	0.469766284639609	33	32
+Nested CV	Elastic-net Cox	60	0.592701598501308	42	19
+External	Clinical Cox	12	0.6875	5	24
+External	Clinical Cox	36	0.720515350877193	14	8
+External	Clinical Cox	60	0.675088028169014	17	2
+External	Ridge Cox	12	0.6875	5	24
+External	Ridge Cox	36	0.720515350877193	14	8
+External	Ridge Cox	60	0.675088028169014	17	2
+External	Elastic-net Cox	12	0.6875	5	24
+External	Elastic-net Cox	36	0.720515350877193	14	8
+External	Elastic-net Cox	60	0.675088028169014	17	2

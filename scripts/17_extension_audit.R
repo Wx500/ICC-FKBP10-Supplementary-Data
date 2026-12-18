@@ -1,0 +1,20 @@
+
+source('scripts/00_setup.R')
+suppressPackageStartupMessages({library(data.table);library(pdftools);library(survival);library(glmnet)})
+out<-'result/17_extension_QA';dir.create(out,recursive=TRUE,showWarnings=FALSE)
+files<-unlist(lapply(c('15_WGCNA','15B_module_projection','16_survival_ML_DCA'),function(x)list.files(file.path('figure',x),pattern='\\.pdf$',full.names=TRUE)))
+audit<-rbindlist(lapply(files,function(f){info<-pdf_info(f);fonts<-pdf_fonts(f);data.table(file=f,pages=info$pages,png_exists=file.exists(sub('pdf$','png',f)),
+ editable_text=nchar(paste(pdf_text(f),collapse=''))>0,fonts=paste(unique(fonts$name),collapse=';'))}))
+stopifnot(nrow(audit)==18,all(audit$pages==1),all(audit$png_exists),all(audit$editable_text))
+fwrite(audit,file.path(out,'extension_PDF_audit.tsv'),sep='\t')
+obj<-readRDS('result/16_survival_ML_DCA/16_models_predictions.rds');inp<-readRDS('result/14_extension_inputs/14_extension_inputs.rds')
+sf<-survfit(obj$fits[['Clinical Cox']],newdata=as.data.frame(inp$test_cl));expected<-1-as.numeric(summary(sf,times=36)$surv)
+actual<-obj$external[model=='Clinical Cox',risk_36]
+stopifnot(length(expected)==length(actual),max(abs(expected-actual))<1e-8)
+for(d in list(obj$external,obj$oof,obj$apparent))stopifnot(all(is.finite(d$risk_36)),all(d$risk_36>=0&d$risk_36<=1),!anyDuplicated(d[,.(sample_id,model)]))
+checks<-data.table(check=c('18 new PDF/PNG pairs; single page; text retained','Breslow clinical absolute risk agrees with survfit','Predictions finite in [0,1]; unique patient/model'),passed=TRUE)
+fwrite(checks,file.path(out,'validation_checks.tsv'),sep='\t')
+pk<-c('WGCNA','glmnet','dcurves','timeROC','survival','UCell','ggplot2','Seurat','clusterProfiler','igraph')
+fwrite(data.table(package=pk,version=vapply(pk,function(x)as.character(packageVersion(x)),character(1))),'environment/extension_package_versions.tsv',sep='\t')
+writeLines(capture.output(sessionInfo()),file.path(out,'sessionInfo.txt'))
+print(checks)

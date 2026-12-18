@@ -1,0 +1,11 @@
+package	version
+WGCNA	1.74
+glmnet	4.1.10
+dcurves	0.5.1
+timeROC	0.4
+survival	3.8.3
+UCell	2.14.0
+ggplot2	4.0.3
+Seurat	5.6.0
+clusterProfiler	4.18.1
+igraph	2.3.3

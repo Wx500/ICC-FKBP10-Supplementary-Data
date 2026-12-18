@@ -1,0 +1,23 @@
+﻿name	label	Count	significance
+GO:0030198	"extracellular matrix
+organization"	77	10.6784283780541
+GO:0043062	"extracellular structure
+organization"	77	10.6784283780541
+GO:0045229	"external encapsulating
+structure organization"	77	10.6784283780541
+GO:0140014	mitotic nuclear division	67	8.64594860845501
+GO:0002009	"morphogenesis of an
+epithelium"	103	8.35098651213491
+GO:0007088	"regulation of mitotic
+nuclear division"	38	7.79407007463458
+GO:0000280	nuclear division	83	7.32702103716767
+GO:0051783	"regulation of nuclear
+division"	41	7.23408777179341
+GO:0000070	"mitotic sister chromatid
+segregation"	49	6.77999045068303
+GO:0098813	"nuclear chromosome
+segregation"	64	5.92749430514576
+GO:1902850	"microtubule cytoskeleton
+organization involved in
+mitosis"	43	5.92749430514576
+GO:0043588	skin development	62	5.85374392641054

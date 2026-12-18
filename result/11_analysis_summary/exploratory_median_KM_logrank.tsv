@@ -1,0 +1,3 @@
+﻿dataset	cutpoint	method	n	p
+GSE107943	5.66476058013746	Within-cohort median; log-rank	30	0.712315859049933
+E-MTAB-6389	6.10552193098361	Within-cohort median; log-rank	75	0.0140982997017859

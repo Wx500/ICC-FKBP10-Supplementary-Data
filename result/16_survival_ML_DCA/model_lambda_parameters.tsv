@@ -1,0 +1,3 @@
+﻿model	lambda_min	lambda_1se	nonzero_molecular
+Ridge Cox	0.612275587976992	102.133723235177	0
+Elastic-net Cox	0.0717551935586661	0.199663088303562	0

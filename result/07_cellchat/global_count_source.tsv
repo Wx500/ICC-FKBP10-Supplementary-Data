@@ -1,0 +1,11 @@
+﻿source	Tumor epithelial	Cholangiocytes	Hepatocytes	Fibroblasts	Endothelial	Macrophages	Dendritic	T cells	NK cells	B cells
+Tumor epithelial	182	147	98	158	168	66	59	64	48	80
+Cholangiocytes	119	87	37	89	113	57	49	44	36	45
+Hepatocytes	91	75	26	70	84	47	33	41	32	42
+Fibroblasts	208	176	151	204	217	105	97	96	84	127
+Endothelial	146	118	102	139	150	85	73	69	62	87
+Macrophages	53	40	22	47	63	57	61	56	42	46
+Dendritic	44	29	23	49	63	56	57	59	41	48
+T cells	24	14	13	27	34	39	36	34	26	28
+NK cells	24	18	13	28	33	38	38	32	33	29
+B cells	100	71	29	68	105	52	47	53	37	49

@@ -1,0 +1,48 @@
+Package	Version	Priority	Built	Repository	RemoteType	RemoteUsername	RemoteRepo	RemoteSubdir	RemoteRef	RemoteSha
+BPCells	0.3.1		R 4.5.2; x86_64-w64-mingw32; 2025-11-14 10:28:13 UTC; windows		github	bnprks	BPCells	r	HEAD	814226d2c2b491e0137ae25b73a8ce42f5eedb44
+Biobase	2.70.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:43:27 UTC; windows	Bioconductor 3.22						
+BiocManager	1.30.27		R 4.5.2; ; 2025-11-15 12:35:15 UTC; windows	CRAN						
+BiocParallel	1.44.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 10:43:03 UTC; windows	Bioconductor 3.22						
+CellChat	1.6.1		R 4.5.2; x86_64-w64-mingw32; 2025-12-25 19:27:26 UTC; windows		github	sqjin	CellChat		HEAD	e4f68625b074247d619c2e488d33970cc531e17c
+ComplexHeatmap	2.26.1		R 4.5.2; ; 2026-03-02 04:30:17 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	880562b42a0cf2c190b461c045198463232a6305
+GEOquery	2.78.0		R 4.5.2; ; 2025-11-09 11:15:06 UTC; windows	Bioconductor 3.22						
+MCPcounter	1.2.0		R 4.5.2; ; 2026-02-28 05:45:36 UTC; windows		github	ebecht	MCPcounter	Source	master	b6eac73e91c246fcff0bb1a5c68a816cd588fc48
+Matrix	1.7-4	recommended	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:53:05 UTC; windows	CRAN						
+Seurat	5.6.0		R 4.5.3; x86_64-w64-mingw32; 2026-10-21 06:04:05 UTC; windows	CRAN	standard				Seurat	
+SingleCellExperiment	1.32.0		R 4.5.2; ; 2025-11-10 06:29:39 UTC; windows	Bioconductor 3.22						
+SummarizedExperiment	1.40.0		R 4.5.2; ; 2025-11-09 10:48:40 UTC; windows	Bioconductor 3.22						
+UCell	2.14.0		R 4.5.2; ; 2026-03-04 08:35:14 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	4d114560bbd24031448e1984b110267be513df36
+WGCNA	1.74		R 4.5.2; x86_64-w64-mingw32; 2026-02-25 04:45:45 UTC; windows	CRAN						
+circlize	0.4.18		R 4.5.3; ; 2026-06-22 03:06:38 UTC; windows	CRAN						
+clusterProfiler	4.18.1		R 4.5.2; ; 2025-11-09 11:28:30 UTC; windows	Bioconductor 3.22						
+data.table	1.18.6.1		R 4.5.3; x86_64-w64-mingw32; 2026-10-21 01:20:49 UTC; windows	CRAN	standard				data.table	
+dcurves	0.5.1		R 4.5.2; ; 2026-02-25 04:34:24 UTC; windows	CRAN	standard				dcurves	0.5.1
+doParallel	1.0.17		R 4.5.2; ; 2025-11-08 03:04:39 UTC; windows	CRAN						
+edgeR	4.8.2		R 4.5.2; x86_64-w64-mingw32; 2026-02-22 05:07:02 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	af0343acbb3998d2d2bb3e3d259bbee17a2c8a7e
+enrichplot	1.30.5		R 4.5.2; ; 2026-03-02 05:58:32 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	fe2192bc5d42a76c0177f70d69f6b7bd6ae8e0db
+future	1.80.0		R 4.5.3; ; 2026-10-21 02:33:01 UTC; windows	CRAN	standard				future	
+ggVennDiagram	1.5.4		R 4.5.2; ; 2025-12-03 05:12:54 UTC; windows	CRAN						
+ggplot2	4.0.3		R 4.5.3; ; 2026-10-21 03:20:31 UTC; windows	CRAN	standard				ggplot2	
+ggraph	2.2.2		R 4.5.2; x86_64-w64-mingw32; 2025-12-30 04:10:10 UTC; windows	CRAN						
+ggrastr	1.0.2		R 4.5.2; ; 2025-11-08 03:54:49 UTC; windows	CRAN						
+ggrepel	0.9.6		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:19:39 UTC; windows	CRAN						
+glmnet	4.1-10		R 4.5.2; x86_64-w64-mingw32; 2025-11-08 03:25:23 UTC; windows	CRAN						
+grid	4.5.2	base	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:50:44 UTC; windows							
+harmony	1.2.4		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:43:21 UTC; windows	CRAN						
+igraph	2.3.3		R 4.5.3; x86_64-w64-mingw32; 2026-07-17 10:46:40 UTC; windows	CRAN	standard				igraph	2.3.3
+jsonlite	2.0.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:30:57 UTC; windows	CRAN						
+limma	3.66.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-09 11:14:47 UTC; windows	Bioconductor 3.22						
+monocle	2.38.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-14 07:33:28 UTC; windows	https://bioc-release.r-universe.dev					RELEASE_3_22	9f2ab5bc963f53b7e40628930645435bcb129667
+monocle3	1.4.26		R 4.5.2; x86_64-w64-mingw32; 2025-11-14 10:43:36 UTC; windows		github	cole-trapnell-lab	monocle3		HEAD	4f4239a0afb0dd1941a0359ba6bec95eb0ccf628
+org.Hs.eg.db	3.22.0		R 4.5.2; ; 2025-11-09 11:39:27 UTC; windows							
+parallel	4.5.2	base	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:51:13 UTC; windows							
+pdftools	3.9.0		R 4.5.3; x86_64-w64-mingw32; 2026-05-23 17:38:30 UTC; windows	CRAN	standard				pdftools	3.9.0
+presto	1.0.0		R 4.5.2; x86_64-w64-mingw32; 2026-01-06 12:18:17 UTC; windows		github	immunogenomics	presto		HEAD	7636b3d0465c468c35853f82f1717d3a64b3c8f6
+ragg	1.5.0		R 4.5.2; x86_64-w64-mingw32; 2025-11-01 02:19:37 UTC; windows	CRAN						
+remotes	2.5.0		R 4.5.3; ; 2026-10-21 01:23:29 UTC; windows	CRAN	standard				remotes	
+scales	1.4.0		R 4.5.2; ; 2025-12-30 02:28:11 UTC; windows	CRAN						
+splines	4.5.2	base	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:51:00 UTC; windows							
+stats	4.5.2	base	R 4.5.2; x86_64-w64-mingw32; 2025-10-31 09:49:08 UTC; windows							
+survival	3.8-3	recommended	R 4.5.2; x86_64-w64-mingw32; 2026-01-15 02:51:01 UTC; windows	CRAN						
+survminer	0.5.1		R 4.5.2; ; 2025-11-15 16:48:25 UTC; windows	CRAN						
+timeROC	0.4		R 4.5.2; ; 2025-11-15 16:45:39 UTC; windows	CRAN						

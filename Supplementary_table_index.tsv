@@ -1,0 +1,40 @@
+﻿Supplementary table	Worksheet	Description	Rows	Source
+S1	S1_Cohorts	Cohorts and analysis roles	6	tables/Table1_cohort_overview.tsv
+S1	S1a_Library_QC	Primary single-cell library identities and retention	8	result/03_singlecell_atlas/qc_locked_retention.tsv
+S1	S1b_iCCA_Donors	Independent iCCA donor inclusion	10	data/metadata/GSE125449_iCCA_sample_inventory.tsv
+S1	S1c_Sorted_QC	Enriched library cell QC	2	result/05_CAF_states/sorted_library_QC.tsv
+S2	S2a_RNAseq_DEG	Complete paired GSE107943 differential expression	28470	result/01_bulk_expression_enrichment/GSE107943_paired_DEG.tsv
+S2	S2b_CCA_DEG	Complete GSE26566 differential expression	17184	result/01_bulk_expression_enrichment/GSE26566_DEG.tsv
+S3	S3a_CandidateGenes	Fixed ER and collagen candidate union	80	result/01_bulk_expression_enrichment/candidate_gene_set.tsv
+S3	S3b_Consensus25	Consensus upregulated candidate genes	25	result/01_bulk_expression_enrichment/consensus_ER_collagen_genes.tsv
+S4	S4a_GO_Shared	GO enrichment of shared upregulated genes	285	result/01_bulk_expression_enrichment/GO_BP.tsv
+S4	S4b_KEGG_Shared	KEGG enrichment of shared upregulated genes	18	result/01_bulk_expression_enrichment/KEGG.tsv
+S5	S5a_AtlasAnnotation	Reviewed atlas cluster labels	19	result/03_singlecell_atlas/reviewed_cluster_annotation.tsv
+S5	S5b_CAFAnnotation	Reviewed CAF cluster labels	9	result/05_CAF_states/reviewed_CAF_annotation.tsv
+S5	S5c_AtlasDonorFKBP10	Primary library by cell-type FKBP10	68	result/03_singlecell_atlas/03_donor_celltype_FKBP10.tsv
+S5	S5d_ValidationFKBP10	Independent donor by cell-type FKBP10	66	result/04_singlecell_validation/validation_donor_celltype_FKBP10.tsv
+S6	S6a_CAF_Pseudobulk	Complete patient-paired mCAF versus vCAF expression	4535	result/06_CAF_functional_programs/patient_paired_mCAF_vs_vCAF_DEG.tsv
+S6	S6b_DonorCellCounts	Patient-level mCAF and vCAF cell counts	5	result/06_CAF_functional_programs/CAF_state_donor_cell_counts.tsv
+S6	S6c_CAF_Programs	Library and state program summaries	44	result/06_CAF_functional_programs/donor_library_state_module_summary.tsv
+S6	S6d_DepthAssociations	Depth-adjusted within-library associations	14	result/06_CAF_functional_programs/within_library_depth_adjusted_associations.tsv
+S7	S7a_GeneModules	All WGCNA gene module assignments	5000	result/15_WGCNA/gene_modules.tsv
+S7	S7b_BrownMembers	FKBP10 module membership and collagen association	491	result/15_WGCNA/FKBP10_module_hubs.tsv
+S7	S7c_Preservation	External WGCNA module preservation	12	result/15_WGCNA/external_module_preservation.tsv
+S8	S8a_Brown_GO	GO enrichment of FKBP10 module	315	result/15B_module_projection/FKBP10_module_GO.tsv
+S8	S8b_DonorProjection	Independent donor by cell-type module scores	66	result/15B_module_projection/independent_donor_celltype_module_scores.tsv
+S8	S8c_ProjectionGenes	474 measured projection genes excluding FKBP10	474	result/15B_module_projection/independent_projection_genes_excluding_FKBP10.tsv
+S9	S9a_CellChat_LR	Complete inferred ligand receptor communications	6911	result/07_cellchat/CellChat_ligand_receptor.tsv
+S9	S9b_CellChat_Groups	CellChat group input sizes	10	result/07_cellchat/CellChat_group_sizes.tsv
+S10	S10a_OS_Cox	Original continuous-expression OS associations	6	result/09_bulk_clinical/FKBP10_OS_models.tsv
+S10	S10b_Median_KM	Cohort-median log-rank comparisons	2	result/11_analysis_summary/exploratory_median_KM_logrank.tsv
+S10	S10c_EMTAB_Clinical	Training cohort clinical and expression values	75	result/14_extension_inputs/training_clinical_features.tsv
+S10	S10d_ExternalClinical	Independent cohort clinical and expression values	30	result/14_extension_inputs/external_clinical_features.tsv
+S11	S11a_ExternalPrediction	Locked external absolute-risk predictions	90	result/16_survival_ML_DCA/external_locked_predictions.tsv
+S11	S11b_Cindex	Nested CV and external concordance	6	result/16_survival_ML_DCA/model_C_index.tsv
+S11	S11c_TimeROC	Time-dependent discrimination estimates	18	result/16_survival_ML_DCA/time_dependent_AUC.tsv
+S11	S11d_DCA	Time-to-event DCA net benefit	560	result/16_survival_ML_DCA/DCA_36month_source.tsv
+S11	S11e_ModelCoefficients	Locked penalized-model coefficients	8	result/16_survival_ML_DCA/locked_model_coefficients.tsv
+S12	S12_TrajectoryCells	CAF trajectory coordinates and states	2807	result/12_plot_source_data/monocle2_trajectory_cell_source.tsv
+S12	S12b_TrendSource	Monocle3 pseudotime and count inputs	2807	result/12_plot_source_data/monocle3_trend_cell_source.tsv
+S13	S13_Software	Primary analysis package versions	21	environment/package_versions.tsv
+S13	S13b_ExtensionSoftware	Extension package versions	10	environment/extension_package_versions.tsv
