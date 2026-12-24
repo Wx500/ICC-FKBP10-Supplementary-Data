@@ -2,7 +2,7 @@
 
 > **Data availability.** This GitHub repository contains the lightweight portion — analysis scripts, published source tables, software/environment records, and inventories (~120 MB). The full archive `Supplementary_Data_S14.zip` (2.87 GB; 285 files, including the 52 RDS checkpoints — ~10.7 GB uncompressed, see `RDS_inventory.tsv`) is available from the [v1.0 Release](https://github.com/Wx500/ICC-FKBP10-Supplementary-Data/releases/tag/v1.0) as 3 split parts (~1 GB each). Reassemble with `cat Supplementary_Data_S14.zip.00* > Supplementary_Data_S14.zip` (Linux/macOS), `copy /b` (Windows), or open part `.001` with 7-Zip. SHA-256 of the reassembled archive: `d5cf2989ca9694c983991d27ce098b8a7529f7e1894d565eb1b1b65b8d4c5b6a`. Place the RDS files under `result/` and `data/raw/GSE26566/` following `RDS_inventory.tsv` to reproduce downstream analyses.
 
-This archive supports the study *FKBP10 marks a collagen-associated transcriptional program in intrahepatic cholangiocarcinoma fibroblasts*. It includes the analysis scripts, the published source tables, software records, and the RDS checkpoints needed to start downstream analyses. The supplied tables from the revision are in `revision/source_data/`.
+This archive supports the study *FKBP10 Expression Is Associated with a Collagen-Processing Transcriptional Signature in Intrahepatic Cholangiocarcinoma Fibroblasts*. It includes the analysis scripts, the published source tables, software records, and the RDS checkpoints needed to start downstream analyses. The supplied tables from the revision are in `revision/source_data/`.
 
 ## Contents
 
